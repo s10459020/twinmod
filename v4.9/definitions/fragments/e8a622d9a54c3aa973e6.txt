@@ -1,0 +1,3 @@
+# Operation｜寫入副作用查證（v4.6.0 正式規格）
+
+Owner: Operation。此 Ref 定義 WRITE_READBACK 前一 Attempt 的副作用核實，不等同即時 contain 操作。須由實際原件、版本、可查狀態、工具副作用與獨立讀回確認效果；無資料時保持 UNKNOWN，任何未知或不一致都不得假設安全重送。需標出有副作用／無副作用／未知的佐證、作用範圍與原授權，明確分離自驗、讀回與專業接受；結果只供 RetryWrite 安全資格判定，不代表 Task/Check 結案。Reliability Off 不透過別名取用其診斷方法。

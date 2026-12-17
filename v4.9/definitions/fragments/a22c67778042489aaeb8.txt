@@ -1,0 +1,15 @@
+{
+  "coverage": "natural-language interface contract, not executable",
+  "key": "IFACE.FOUNDATION.RESOLVE_SLICE",
+  "ref": {
+    "id": "IFACE.FOUNDATION.RESOLVE_SLICE",
+    "revision": "4.0.0-rc1",
+    "scope": "TWINMOD.v4"
+  },
+  "section": "foundation",
+  "value": {
+    "contract": "|IFACE.FOUNDATION.RESOLVE_SLICE|Ref/selector、來源版本或完整性依據、合法可讀範圍→唯一片段/多解/無法取得/不一致及來源|D/O/S；原資源 owner 維護|取到即生效/全局不存在|",
+    "source_sha256": "707b7a5661b0242f95744ababb7af206f47c02f1d3c87bf7d3d84742051e9115",
+    "usage": "optional when needed; no new stage or authority"
+  }
+}

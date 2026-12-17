@@ -1,0 +1,222 @@
+{
+  "key": "RULE.C3.OPERATION.LEGAL_EXECUTION",
+  "owner": {
+    "id": "MOD.OPERATION",
+    "revision": "4.0.0-rc1",
+    "scope": "TWINMOD.v4"
+  },
+  "ref": {
+    "id": "RULE.C3.OPERATION.LEGAL_EXECUTION",
+    "revision": "4.0.0-rc1",
+    "scope": "TWINMOD.v4"
+  },
+  "section": "localInterface",
+  "value": {
+    "authorityNote": "Provider is a semantic interface or operation reference, not authentication or proof of authority; verify original inputs, context, proof and actual authorization separately.",
+    "expression": {
+      "args": [
+        {
+          "id": "authorized",
+          "resultType": {
+            "definitionRef": {
+              "id": "TYPE.CORE.TRUTH",
+              "revision": "4.0.0-rc1",
+              "scope": "TWINMOD.v4"
+            },
+            "kind": "type",
+            "scopePolicy": "exact",
+            "tag": "ref"
+          },
+          "tag": "variable",
+          "version": "common-1.2-candidate"
+        },
+        {
+          "id": "conditions_satisfied",
+          "resultType": {
+            "definitionRef": {
+              "id": "TYPE.CORE.TRUTH",
+              "revision": "4.0.0-rc1",
+              "scope": "TWINMOD.v4"
+            },
+            "kind": "type",
+            "scopePolicy": "exact",
+            "tag": "ref"
+          },
+          "tag": "variable",
+          "version": "common-1.2-candidate"
+        },
+        {
+          "id": "safe",
+          "resultType": {
+            "definitionRef": {
+              "id": "TYPE.CORE.TRUTH",
+              "revision": "4.0.0-rc1",
+              "scope": "TWINMOD.v4"
+            },
+            "kind": "type",
+            "scopePolicy": "exact",
+            "tag": "ref"
+          },
+          "tag": "variable",
+          "version": "common-1.2-candidate"
+        }
+      ],
+      "resultType": {
+        "definitionRef": {
+          "id": "TYPE.CORE.TRUTH",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "kind": "type",
+        "scopePolicy": "exact",
+        "tag": "ref"
+      },
+      "tag": "all",
+      "version": "common-1.2-candidate"
+    },
+    "inputProvider": {
+      "authorized": {
+        "assertion": {
+          "definitionRef": {
+            "id": "RULE.C3.OPERATION.LEGAL_EXECUTION",
+            "revision": "4.0.0-rc1",
+            "scope": "TWINMOD.v4"
+          },
+          "fieldPath": [
+            "authorized"
+          ]
+        },
+        "provider": {
+          "id": "OP.OPERATION.AUTHORITY_AND_CONDITIONS",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "type": {
+          "definitionRef": {
+            "id": "TYPE.CORE.TRUTH",
+            "revision": "4.0.0-rc1",
+            "scope": "TWINMOD.v4"
+          },
+          "kind": "type",
+          "scopePolicy": "exact",
+          "tag": "ref"
+        }
+      },
+      "conditions_satisfied": {
+        "assertion": {
+          "definitionRef": {
+            "id": "RULE.C3.OPERATION.LEGAL_EXECUTION",
+            "revision": "4.0.0-rc1",
+            "scope": "TWINMOD.v4"
+          },
+          "fieldPath": [
+            "conditions_satisfied"
+          ]
+        },
+        "provider": {
+          "id": "OP.OPERATION.AUTHORITY_AND_CONDITIONS",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "type": {
+          "definitionRef": {
+            "id": "TYPE.CORE.TRUTH",
+            "revision": "4.0.0-rc1",
+            "scope": "TWINMOD.v4"
+          },
+          "kind": "type",
+          "scopePolicy": "exact",
+          "tag": "ref"
+        }
+      },
+      "safe": {
+        "assertion": {
+          "definitionRef": {
+            "id": "RULE.C3.OPERATION.LEGAL_EXECUTION",
+            "revision": "4.0.0-rc1",
+            "scope": "TWINMOD.v4"
+          },
+          "fieldPath": [
+            "safe"
+          ]
+        },
+        "provider": {
+          "id": "OP.OPERATION.AUTHORITY_AND_CONDITIONS",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "type": {
+          "definitionRef": {
+            "id": "TYPE.CORE.TRUTH",
+            "revision": "4.0.0-rc1",
+            "scope": "TWINMOD.v4"
+          },
+          "kind": "type",
+          "scopePolicy": "exact",
+          "tag": "ref"
+        }
+      }
+    },
+    "limit": "不派送工具；合法性只是必要條件，實際效果須另驗；所有模式保留最低安全。",
+    "operation": {
+      "id": "OP.OPERATION.EXECUTE_FEASIBLE_WORK",
+      "revision": "4.0.0-rc1",
+      "scope": "TWINMOD.v4"
+    },
+    "owner": {
+      "id": "MOD.OPERATION",
+      "revision": "4.0.0-rc1",
+      "scope": "TWINMOD.v4"
+    },
+    "parameters": {
+      "authorized": {
+        "definitionRef": {
+          "id": "TYPE.CORE.TRUTH",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "kind": "type",
+        "scopePolicy": "exact",
+        "tag": "ref"
+      },
+      "conditions_satisfied": {
+        "definitionRef": {
+          "id": "TYPE.CORE.TRUTH",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "kind": "type",
+        "scopePolicy": "exact",
+        "tag": "ref"
+      },
+      "safe": {
+        "definitionRef": {
+          "id": "TYPE.CORE.TRUTH",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "kind": "type",
+        "scopePolicy": "exact",
+        "tag": "ref"
+      }
+    },
+    "priorRef": {
+      "id": "RULE.C3.OPERATION.LEGAL_EXECUTION",
+      "revision": "4.0.0-rc1",
+      "scope": "TWINMOD.v4"
+    },
+    "ref": {
+      "id": "RULE.C3.OPERATION.LEGAL_EXECUTION",
+      "revision": "4.0.0-rc1",
+      "scope": "TWINMOD.v4"
+    },
+    "result": "necessary_condition_slice",
+    "source": {
+      "line": 14,
+      "line_sha256": "061895995eba95e45803397c7f08c6bd2ef98fd70c535edf69ff7c2107b599d4",
+      "path": "OPERATION/INTERACTION.md",
+      "selector": "當前已取得執行授權且具備必要條件",
+      "sha256": "1482cdfa2bfaf9ab9c96936c45b8a50e3903630bd0229126d4cee6245dc85811"
+    }
+  }
+}

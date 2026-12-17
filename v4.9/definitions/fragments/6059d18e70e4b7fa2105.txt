@@ -1,0 +1,5 @@
+
+
+## C12 R11｜RULE.RELIABILITY.RESOURCE_RECOVERY（研究候選）
+`RULE.RELIABILITY.RESOURCE_RECOVERY@4.0.0-rc1`
+依實際觀測辨識已知恢復方法、作用範圍與接續條件；throttled遵循平台提示，下一合法機會依原保存契約再核對；未知副作用先驗證，讀回未證不重送，確認一致方認列原作用；不得將提示時間當作確切重置。

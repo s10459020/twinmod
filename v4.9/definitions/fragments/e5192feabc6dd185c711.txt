@@ -1,0 +1,30 @@
+{
+  "join": "ALL_APPLICABLE",
+  "obligations": [
+    {
+      "id": "OBL.FLOW.DAILY",
+      "revision": "4.0.0-rc1",
+      "scope": "TWINMOD.v4"
+    },
+    {
+      "id": "OBL.FLOW.FEEDBACK",
+      "revision": "4.0.0-rc1",
+      "scope": "TWINMOD.v4"
+    }
+  ],
+  "owner": {
+    "id": "MOD.RECONCILIATION",
+    "revision": "4.0.0-rc1",
+    "scope": "TWINMOD.v4"
+  },
+  "priorRef": {
+    "id": "WF.FLOW.DAILY_FEEDBACK_SLICE",
+    "revision": "4.0.0-rc1",
+    "scope": "TWINMOD.v4"
+  },
+  "ref": {
+    "id": "WF.FLOW.DAILY_FEEDBACK_SLICE",
+    "revision": "4.0.0-rc1",
+    "scope": "TWINMOD.v4"
+  }
+}

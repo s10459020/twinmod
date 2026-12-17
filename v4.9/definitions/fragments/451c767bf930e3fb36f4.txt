@@ -1,0 +1,15 @@
+{
+  "coverage": "natural-language interface contract, not executable",
+  "key": "IFACE.FOUNDATION.EVOLVE_SLICE",
+  "ref": {
+    "id": "IFACE.FOUNDATION.EVOLVE_SLICE",
+    "revision": "4.0.0-rc1",
+    "scope": "TWINMOD.v4"
+  },
+  "section": "foundation",
+  "value": {
+    "contract": "|IFACE.FOUNDATION.EVOLVE_SLICE|有價值的新觀測/需求、原版本與受影響消費關係→有據增量、修訂候選、原位回報或不採用|Research/資產 owner；Feedback/Planning/Reliability/Collaboration 按既有採用及觸發|回饋即採納、強制上報所有操作|",
+    "source_sha256": "707b7a5661b0242f95744ababb7af206f47c02f1d3c87bf7d3d84742051e9115",
+    "usage": "optional when needed; no new stage or authority"
+  }
+}

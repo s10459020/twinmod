@@ -1,0 +1,45 @@
+{
+  "join": "ALL_APPLICABLE",
+  "obligations": [
+    {
+      "id": "OBL.FLOW.VERIFY_EFFECT",
+      "revision": "4.0.0-rc1",
+      "scope": "TWINMOD.v4"
+    },
+    {
+      "id": "OBL.FLOW.REPAIR",
+      "revision": "4.0.0-rc1",
+      "scope": "TWINMOD.v4"
+    },
+    {
+      "id": "OBL.FLOW.VERIFY_ACCEPTANCE",
+      "revision": "4.0.0-rc1",
+      "scope": "TWINMOD.v4"
+    },
+    {
+      "id": "OBL.FLOW.DIAGNOSIS",
+      "revision": "4.0.0-rc1",
+      "scope": "TWINMOD.v4"
+    },
+    {
+      "id": "OBL.FLOW.INDEPENDENT",
+      "revision": "4.0.0-rc1",
+      "scope": "TWINMOD.v4"
+    }
+  ],
+  "owner": {
+    "id": "MOD.OPERATION",
+    "revision": "4.0.0-rc1",
+    "scope": "TWINMOD.v4"
+  },
+  "priorRef": {
+    "id": "WF.FLOW.RECOVERY_CONTINUATION_SLICE",
+    "revision": "4.0.0-rc1",
+    "scope": "TWINMOD.v4"
+  },
+  "ref": {
+    "id": "WF.FLOW.RECOVERY_CONTINUATION_SLICE",
+    "revision": "4.0.0-rc1",
+    "scope": "TWINMOD.v4"
+  }
+}

@@ -1,0 +1,1 @@
+- 接口：一般工程理解依 Operation；獨立 PRESENTATION 依 Project 模組；Reporting 決定正式作用域、截止及比較基準，選擇性呈現不縮減比較母集，成品核可不更新基準。清算按自身契約，不新增報告或 Task 義務。

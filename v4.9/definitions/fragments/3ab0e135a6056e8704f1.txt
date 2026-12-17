@@ -1,0 +1,3 @@
+## RESEARCH Task Type
+以查詢、討論、分析、需求釐清、比較、實驗及有據推導回答問題，取得知識、理解或研究裁決。有效既有證據足以支持交付時不要求重新實作或測試；若原 Task 承諾實測，仍須取得實際證據。依目的、已有成果與未知選擇必要方法；由適當人員進行必要訪談。驗收以原交付、Check、證據適用性及結論充分性為準；不能以分析或計畫取代承諾的實驗。本方法必須採用 Planning.Progressive 或 Version-led；按 [Project STRUCTURE](../PROJECT/STRUCTURE.md) 的 Type 契約與合法 Operation 使用。
+

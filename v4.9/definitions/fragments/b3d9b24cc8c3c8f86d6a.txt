@@ -1,0 +1,7 @@
+
+
+## TWINMOD.v4|RULE.COLLABORATION.WORK_COMPOSITION|4.0.0-rc1｜共同工作組合原位候選
+本段只聲明下列既有事件／操作在有據規劃或反應情境的可組合語意，不改其他操作，不將 event mapping 等同完整義務工作流。既有 Mode、參數、權威、授權及成果判準保持。
+- `TWINMOD.v4|EVT.COLLABORATION.RETURN|4.0.0-rc1` → `TWINMOD.v4|OP.COLLABORATION.RECEIVE_AND_VERIFY|4.0.0-rc1`；PLANNED／MUST；節點 DELIVERY_ACCEPTANCE；作用域 DELIVERY；Delegated 已有具體交付契約及預期回傳，實際回傳才驗收；不盲重派或假裝接收。
+- `TWINMOD.v4|EVT.COLLABORATION.NECESSARY_WAIT_DUE|4.0.0-rc1` → `TWINMOD.v4|OP.COLLABORATION.MANAGE_PLANNED_NECESSARY_WAIT|4.0.0-rc1`；PLANNED／MUST；節點 WAIT_CONDITION；作用域 WORK_NODE, DELIVERY；原先合法規劃之必要等待或外部條件；只處理原契約，不輪詢。
+

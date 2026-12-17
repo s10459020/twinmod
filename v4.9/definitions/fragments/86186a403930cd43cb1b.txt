@@ -1,0 +1,274 @@
+{
+  "key": "RULE.C3.FEEDBACK.SAFE_CLEANUP",
+  "owner": {
+    "id": "MOD.FEEDBACK",
+    "revision": "4.0.0-rc1",
+    "scope": "TWINMOD.v4"
+  },
+  "ref": {
+    "id": "RULE.C3.FEEDBACK.SAFE_CLEANUP",
+    "revision": "4.0.0-rc1",
+    "scope": "TWINMOD.v4"
+  },
+  "section": "localInterface",
+  "value": {
+    "authorityNote": "Provider is a semantic interface or operation reference, not authentication or proof of authority; verify original inputs, context, proof and actual authorization separately.",
+    "expression": {
+      "args": [
+        {
+          "id": "disposition_supported",
+          "resultType": {
+            "definitionRef": {
+              "id": "TYPE.CORE.TRUTH",
+              "revision": "4.0.0-rc1",
+              "scope": "TWINMOD.v4"
+            },
+            "kind": "type",
+            "scopePolicy": "exact",
+            "tag": "ref"
+          },
+          "tag": "variable",
+          "version": "common-1.2-candidate"
+        },
+        {
+          "id": "unique_information_preserved",
+          "resultType": {
+            "definitionRef": {
+              "id": "TYPE.CORE.TRUTH",
+              "revision": "4.0.0-rc1",
+              "scope": "TWINMOD.v4"
+            },
+            "kind": "type",
+            "scopePolicy": "exact",
+            "tag": "ref"
+          },
+          "tag": "variable",
+          "version": "common-1.2-candidate"
+        },
+        {
+          "id": "current_entry_verified",
+          "resultType": {
+            "definitionRef": {
+              "id": "TYPE.CORE.TRUTH",
+              "revision": "4.0.0-rc1",
+              "scope": "TWINMOD.v4"
+            },
+            "kind": "type",
+            "scopePolicy": "exact",
+            "tag": "ref"
+          },
+          "tag": "variable",
+          "version": "common-1.2-candidate"
+        },
+        {
+          "id": "authorized",
+          "resultType": {
+            "definitionRef": {
+              "id": "TYPE.CORE.TRUTH",
+              "revision": "4.0.0-rc1",
+              "scope": "TWINMOD.v4"
+            },
+            "kind": "type",
+            "scopePolicy": "exact",
+            "tag": "ref"
+          },
+          "tag": "variable",
+          "version": "common-1.2-candidate"
+        }
+      ],
+      "resultType": {
+        "definitionRef": {
+          "id": "TYPE.CORE.TRUTH",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "kind": "type",
+        "scopePolicy": "exact",
+        "tag": "ref"
+      },
+      "tag": "all",
+      "version": "common-1.2-candidate"
+    },
+    "inputProvider": {
+      "authorized": {
+        "assertion": {
+          "definitionRef": {
+            "id": "RULE.C3.FEEDBACK.SAFE_CLEANUP",
+            "revision": "4.0.0-rc1",
+            "scope": "TWINMOD.v4"
+          },
+          "fieldPath": [
+            "authorized"
+          ]
+        },
+        "provider": {
+          "id": "OP.OPERATION.AUTHORITY_AND_CONDITIONS",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "type": {
+          "definitionRef": {
+            "id": "TYPE.CORE.TRUTH",
+            "revision": "4.0.0-rc1",
+            "scope": "TWINMOD.v4"
+          },
+          "kind": "type",
+          "scopePolicy": "exact",
+          "tag": "ref"
+        }
+      },
+      "current_entry_verified": {
+        "assertion": {
+          "definitionRef": {
+            "id": "RULE.C3.FEEDBACK.SAFE_CLEANUP",
+            "revision": "4.0.0-rc1",
+            "scope": "TWINMOD.v4"
+          },
+          "fieldPath": [
+            "current_entry_verified"
+          ]
+        },
+        "provider": {
+          "id": "OP.OPERATION.UNDERSTAND_AND_VERIFY",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "type": {
+          "definitionRef": {
+            "id": "TYPE.CORE.TRUTH",
+            "revision": "4.0.0-rc1",
+            "scope": "TWINMOD.v4"
+          },
+          "kind": "type",
+          "scopePolicy": "exact",
+          "tag": "ref"
+        }
+      },
+      "disposition_supported": {
+        "assertion": {
+          "definitionRef": {
+            "id": "RULE.C3.FEEDBACK.SAFE_CLEANUP",
+            "revision": "4.0.0-rc1",
+            "scope": "TWINMOD.v4"
+          },
+          "fieldPath": [
+            "disposition_supported"
+          ]
+        },
+        "provider": {
+          "id": "OP.FEEDBACK.FEEDBACK_FOLLOWTHROUGH",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "type": {
+          "definitionRef": {
+            "id": "TYPE.CORE.TRUTH",
+            "revision": "4.0.0-rc1",
+            "scope": "TWINMOD.v4"
+          },
+          "kind": "type",
+          "scopePolicy": "exact",
+          "tag": "ref"
+        }
+      },
+      "unique_information_preserved": {
+        "assertion": {
+          "definitionRef": {
+            "id": "RULE.C3.FEEDBACK.SAFE_CLEANUP",
+            "revision": "4.0.0-rc1",
+            "scope": "TWINMOD.v4"
+          },
+          "fieldPath": [
+            "unique_information_preserved"
+          ]
+        },
+        "provider": {
+          "id": "OP.FEEDBACK.FEEDBACK_FOLLOWTHROUGH",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "type": {
+          "definitionRef": {
+            "id": "TYPE.CORE.TRUTH",
+            "revision": "4.0.0-rc1",
+            "scope": "TWINMOD.v4"
+          },
+          "kind": "type",
+          "scopePolicy": "exact",
+          "tag": "ref"
+        }
+      }
+    },
+    "limit": "僅清理前必要條件；清理後仍核對刪除、保留、新投遞及承接，不以採納等於落實。",
+    "operation": {
+      "id": "OP.FEEDBACK.FEEDBACK_FOLLOWTHROUGH",
+      "revision": "4.0.0-rc1",
+      "scope": "TWINMOD.v4"
+    },
+    "owner": {
+      "id": "MOD.FEEDBACK",
+      "revision": "4.0.0-rc1",
+      "scope": "TWINMOD.v4"
+    },
+    "parameters": {
+      "authorized": {
+        "definitionRef": {
+          "id": "TYPE.CORE.TRUTH",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "kind": "type",
+        "scopePolicy": "exact",
+        "tag": "ref"
+      },
+      "current_entry_verified": {
+        "definitionRef": {
+          "id": "TYPE.CORE.TRUTH",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "kind": "type",
+        "scopePolicy": "exact",
+        "tag": "ref"
+      },
+      "disposition_supported": {
+        "definitionRef": {
+          "id": "TYPE.CORE.TRUTH",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "kind": "type",
+        "scopePolicy": "exact",
+        "tag": "ref"
+      },
+      "unique_information_preserved": {
+        "definitionRef": {
+          "id": "TYPE.CORE.TRUTH",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "kind": "type",
+        "scopePolicy": "exact",
+        "tag": "ref"
+      }
+    },
+    "priorRef": {
+      "id": "RULE.C3.FEEDBACK.SAFE_CLEANUP",
+      "revision": "4.0.0-rc1",
+      "scope": "TWINMOD.v4"
+    },
+    "ref": {
+      "id": "RULE.C3.FEEDBACK.SAFE_CLEANUP",
+      "revision": "4.0.0-rc1",
+      "scope": "TWINMOD.v4"
+    },
+    "result": "necessary_condition_slice",
+    "source": {
+      "line": 28,
+      "line_sha256": "5a0ceb4510d5c0b72cae4197d0ffb422deefb6d4205bd61d30a0b520ecb0bf40",
+      "path": "FEEDBACK/FEEDBACK.md",
+      "selector": "必要的獨有證據、限制、來源與決策先保存",
+      "sha256": "7b9e04fd5b0fe142acfcd79bdcb55bc2661f8b4bb90d00442e14b075ba0a68e6"
+    }
+  }
+}

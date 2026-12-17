@@ -1,0 +1,222 @@
+{
+  "key": "RULE.C3.RECONCILIATION.COVERAGE",
+  "owner": {
+    "id": "MOD.RECONCILIATION",
+    "revision": "4.0.0-rc1",
+    "scope": "TWINMOD.v4"
+  },
+  "ref": {
+    "id": "RULE.C3.RECONCILIATION.COVERAGE",
+    "revision": "4.0.0-rc1",
+    "scope": "TWINMOD.v4"
+  },
+  "section": "localInterface",
+  "value": {
+    "authorityNote": "Provider is a semantic interface or operation reference, not authentication or proof of authority; verify original inputs, context, proof and actual authorization separately.",
+    "expression": {
+      "args": [
+        {
+          "id": "scope_covered",
+          "resultType": {
+            "definitionRef": {
+              "id": "TYPE.CORE.TRUTH",
+              "revision": "4.0.0-rc1",
+              "scope": "TWINMOD.v4"
+            },
+            "kind": "type",
+            "scopePolicy": "exact",
+            "tag": "ref"
+          },
+          "tag": "variable",
+          "version": "common-1.2-candidate"
+        },
+        {
+          "id": "necessary_actions_verified",
+          "resultType": {
+            "definitionRef": {
+              "id": "TYPE.CORE.TRUTH",
+              "revision": "4.0.0-rc1",
+              "scope": "TWINMOD.v4"
+            },
+            "kind": "type",
+            "scopePolicy": "exact",
+            "tag": "ref"
+          },
+          "tag": "variable",
+          "version": "common-1.2-candidate"
+        },
+        {
+          "id": "required_authority_satisfied",
+          "resultType": {
+            "definitionRef": {
+              "id": "TYPE.CORE.TRUTH",
+              "revision": "4.0.0-rc1",
+              "scope": "TWINMOD.v4"
+            },
+            "kind": "type",
+            "scopePolicy": "exact",
+            "tag": "ref"
+          },
+          "tag": "variable",
+          "version": "common-1.2-candidate"
+        }
+      ],
+      "resultType": {
+        "definitionRef": {
+          "id": "TYPE.CORE.TRUTH",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "kind": "type",
+        "scopePolicy": "exact",
+        "tag": "ref"
+      },
+      "tag": "all",
+      "version": "common-1.2-candidate"
+    },
+    "inputProvider": {
+      "necessary_actions_verified": {
+        "assertion": {
+          "definitionRef": {
+            "id": "RULE.C3.RECONCILIATION.COVERAGE",
+            "revision": "4.0.0-rc1",
+            "scope": "TWINMOD.v4"
+          },
+          "fieldPath": [
+            "necessary_actions_verified"
+          ]
+        },
+        "provider": {
+          "id": "OP.OPERATION.RECONCILE_ACTUAL_OBLIGATION_COVERAGE",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "type": {
+          "definitionRef": {
+            "id": "TYPE.CORE.TRUTH",
+            "revision": "4.0.0-rc1",
+            "scope": "TWINMOD.v4"
+          },
+          "kind": "type",
+          "scopePolicy": "exact",
+          "tag": "ref"
+        }
+      },
+      "required_authority_satisfied": {
+        "assertion": {
+          "definitionRef": {
+            "id": "RULE.C3.RECONCILIATION.COVERAGE",
+            "revision": "4.0.0-rc1",
+            "scope": "TWINMOD.v4"
+          },
+          "fieldPath": [
+            "required_authority_satisfied"
+          ]
+        },
+        "provider": {
+          "id": "OP.OPERATION.AUTHORITY_AND_CONDITIONS",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "type": {
+          "definitionRef": {
+            "id": "TYPE.CORE.TRUTH",
+            "revision": "4.0.0-rc1",
+            "scope": "TWINMOD.v4"
+          },
+          "kind": "type",
+          "scopePolicy": "exact",
+          "tag": "ref"
+        }
+      },
+      "scope_covered": {
+        "assertion": {
+          "definitionRef": {
+            "id": "RULE.C3.RECONCILIATION.COVERAGE",
+            "revision": "4.0.0-rc1",
+            "scope": "TWINMOD.v4"
+          },
+          "fieldPath": [
+            "scope_covered"
+          ]
+        },
+        "provider": {
+          "id": "OP.RECONCILIATION.EVENT_RECONCILE",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "type": {
+          "definitionRef": {
+            "id": "TYPE.CORE.TRUTH",
+            "revision": "4.0.0-rc1",
+            "scope": "TWINMOD.v4"
+          },
+          "kind": "type",
+          "scopePolicy": "exact",
+          "tag": "ref"
+        }
+      }
+    },
+    "limit": "是所宣告管理範圍必要條件；不自動認列報告結算或 Task 完成，非阻塞未決可承接。",
+    "operation": {
+      "id": "OP.RECONCILIATION.EVENT_RECONCILE",
+      "revision": "4.0.0-rc1",
+      "scope": "TWINMOD.v4"
+    },
+    "owner": {
+      "id": "MOD.RECONCILIATION",
+      "revision": "4.0.0-rc1",
+      "scope": "TWINMOD.v4"
+    },
+    "parameters": {
+      "necessary_actions_verified": {
+        "definitionRef": {
+          "id": "TYPE.CORE.TRUTH",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "kind": "type",
+        "scopePolicy": "exact",
+        "tag": "ref"
+      },
+      "required_authority_satisfied": {
+        "definitionRef": {
+          "id": "TYPE.CORE.TRUTH",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "kind": "type",
+        "scopePolicy": "exact",
+        "tag": "ref"
+      },
+      "scope_covered": {
+        "definitionRef": {
+          "id": "TYPE.CORE.TRUTH",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "kind": "type",
+        "scopePolicy": "exact",
+        "tag": "ref"
+      }
+    },
+    "priorRef": {
+      "id": "RULE.C3.RECONCILIATION.COVERAGE",
+      "revision": "4.0.0-rc1",
+      "scope": "TWINMOD.v4"
+    },
+    "ref": {
+      "id": "RULE.C3.RECONCILIATION.COVERAGE",
+      "revision": "4.0.0-rc1",
+      "scope": "TWINMOD.v4"
+    },
+    "result": "necessary_condition_slice",
+    "source": {
+      "line": 19,
+      "line_sha256": "707162d4cc4e8148908f28d5102cdd93dc1b882ca71c4ebb22ae1faba327f396",
+      "path": "RECONCILIATION/RECONCILIATION.md",
+      "selector": "僅在所需操作及原權威的核可、驗收完成後記錄完成",
+      "sha256": "9e18247b7d9865df25d2be2d5ac265c32c60d800133ff6cd42ddfe03bbbaefb6"
+    }
+  }
+}

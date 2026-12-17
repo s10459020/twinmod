@@ -1,0 +1,222 @@
+{
+  "key": "RULE.C3.PRESENTATION.ACTUAL_CLAIM",
+  "owner": {
+    "id": "MOD.PRESENTATION",
+    "revision": "4.0.0-rc1",
+    "scope": "TWINMOD.v4"
+  },
+  "ref": {
+    "id": "RULE.C3.PRESENTATION.ACTUAL_CLAIM",
+    "revision": "4.0.0-rc1",
+    "scope": "TWINMOD.v4"
+  },
+  "section": "localInterface",
+  "value": {
+    "authorityNote": "Provider is a semantic interface or operation reference, not authentication or proof of authority; verify original inputs, context, proof and actual authorization separately.",
+    "expression": {
+      "args": [
+        {
+          "id": "claim_supported",
+          "resultType": {
+            "definitionRef": {
+              "id": "TYPE.CORE.TRUTH",
+              "revision": "4.0.0-rc1",
+              "scope": "TWINMOD.v4"
+            },
+            "kind": "type",
+            "scopePolicy": "exact",
+            "tag": "ref"
+          },
+          "tag": "variable",
+          "version": "common-1.2-candidate"
+        },
+        {
+          "id": "scope_matches",
+          "resultType": {
+            "definitionRef": {
+              "id": "TYPE.CORE.TRUTH",
+              "revision": "4.0.0-rc1",
+              "scope": "TWINMOD.v4"
+            },
+            "kind": "type",
+            "scopePolicy": "exact",
+            "tag": "ref"
+          },
+          "tag": "variable",
+          "version": "common-1.2-candidate"
+        },
+        {
+          "id": "actual_not_expected",
+          "resultType": {
+            "definitionRef": {
+              "id": "TYPE.CORE.TRUTH",
+              "revision": "4.0.0-rc1",
+              "scope": "TWINMOD.v4"
+            },
+            "kind": "type",
+            "scopePolicy": "exact",
+            "tag": "ref"
+          },
+          "tag": "variable",
+          "version": "common-1.2-candidate"
+        }
+      ],
+      "resultType": {
+        "definitionRef": {
+          "id": "TYPE.CORE.TRUTH",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "kind": "type",
+        "scopePolicy": "exact",
+        "tag": "ref"
+      },
+      "tag": "all",
+      "version": "common-1.2-candidate"
+    },
+    "inputProvider": {
+      "actual_not_expected": {
+        "assertion": {
+          "definitionRef": {
+            "id": "RULE.C3.PRESENTATION.ACTUAL_CLAIM",
+            "revision": "4.0.0-rc1",
+            "scope": "TWINMOD.v4"
+          },
+          "fieldPath": [
+            "actual_not_expected"
+          ]
+        },
+        "provider": {
+          "id": "OP.PRESENTATION.DISTINGUISH_EXPECTED_ACTUAL_AND_UNRESOLVED",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "type": {
+          "definitionRef": {
+            "id": "TYPE.CORE.TRUTH",
+            "revision": "4.0.0-rc1",
+            "scope": "TWINMOD.v4"
+          },
+          "kind": "type",
+          "scopePolicy": "exact",
+          "tag": "ref"
+        }
+      },
+      "claim_supported": {
+        "assertion": {
+          "definitionRef": {
+            "id": "RULE.C3.PRESENTATION.ACTUAL_CLAIM",
+            "revision": "4.0.0-rc1",
+            "scope": "TWINMOD.v4"
+          },
+          "fieldPath": [
+            "claim_supported"
+          ]
+        },
+        "provider": {
+          "id": "OP.PROJECT.EVIDENCE_ASSESSMENT",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "type": {
+          "definitionRef": {
+            "id": "TYPE.CORE.TRUTH",
+            "revision": "4.0.0-rc1",
+            "scope": "TWINMOD.v4"
+          },
+          "kind": "type",
+          "scopePolicy": "exact",
+          "tag": "ref"
+        }
+      },
+      "scope_matches": {
+        "assertion": {
+          "definitionRef": {
+            "id": "RULE.C3.PRESENTATION.ACTUAL_CLAIM",
+            "revision": "4.0.0-rc1",
+            "scope": "TWINMOD.v4"
+          },
+          "fieldPath": [
+            "scope_matches"
+          ]
+        },
+        "provider": {
+          "id": "OP.PRESENTATION.GROUND_PRESENTATION_IN_AUTHORITATIVE_RESULTS",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "type": {
+          "definitionRef": {
+            "id": "TYPE.CORE.TRUTH",
+            "revision": "4.0.0-rc1",
+            "scope": "TWINMOD.v4"
+          },
+          "kind": "type",
+          "scopePolicy": "exact",
+          "tag": "ref"
+        }
+      }
+    },
+    "limit": "僅某個實際成果主張；候選及未知仍可呈現且須標示，不推定受眾理解或新工作授權。",
+    "operation": {
+      "id": "OP.PRESENTATION.GROUND_PRESENTATION_IN_AUTHORITATIVE_RESULTS",
+      "revision": "4.0.0-rc1",
+      "scope": "TWINMOD.v4"
+    },
+    "owner": {
+      "id": "MOD.PRESENTATION",
+      "revision": "4.0.0-rc1",
+      "scope": "TWINMOD.v4"
+    },
+    "parameters": {
+      "actual_not_expected": {
+        "definitionRef": {
+          "id": "TYPE.CORE.TRUTH",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "kind": "type",
+        "scopePolicy": "exact",
+        "tag": "ref"
+      },
+      "claim_supported": {
+        "definitionRef": {
+          "id": "TYPE.CORE.TRUTH",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "kind": "type",
+        "scopePolicy": "exact",
+        "tag": "ref"
+      },
+      "scope_matches": {
+        "definitionRef": {
+          "id": "TYPE.CORE.TRUTH",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "kind": "type",
+        "scopePolicy": "exact",
+        "tag": "ref"
+      }
+    },
+    "priorRef": {
+      "id": "RULE.C3.PRESENTATION.ACTUAL_CLAIM",
+      "revision": "4.0.0-rc1",
+      "scope": "TWINMOD.v4"
+    },
+    "ref": {
+      "id": "RULE.C3.PRESENTATION.ACTUAL_CLAIM",
+      "revision": "4.0.0-rc1",
+      "scope": "TWINMOD.v4"
+    },
+    "result": "necessary_condition_slice",
+    "source": {
+      "line": 27,
+      "line_sha256": "a2b8b1d394fbd1d4a1465863bc923fe1e0f4029925cee8cd2664d5eb102cae7b",
+      "path": "PRESENTATION/PRESENTATION.md",
+      "selector": "不將核可規劃或候選構想冒充已實現能力",
+      "sha256": "eb4e33260f434cd5280a448df9c1ac2b88a925ca69c983b2edd9a9652e53347c"
+    }
+  }
+}

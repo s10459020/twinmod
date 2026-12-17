@@ -1,0 +1,5 @@
+
+
+## C12 R11｜RULE.RELIABILITY.RESOURCE_DIAGNOSIS（研究候選）
+`RULE.RELIABILITY.RESOURCE_DIAGNOSIS@4.0.0-rc1`
+只有相容Mode可研究根因；區分工具現象與推測，跨案競爭需同一合法作用域、可比事件、可用容量資訊及必要控制變因。不因並發、時間接近、恢復或單一錯誤直接建立因果。無足夠資料保留UNKNOWN；不為驗證故意耗盡配額。

@@ -1,0 +1,223 @@
+{
+  "coverage": "bounded candidate",
+  "key": "RULE.C3.SCHEDULING.B_SELECTION",
+  "owner": {
+    "id": "MOD.SCHEDULING",
+    "revision": "4.0.0-rc1",
+    "scope": "TWINMOD.v4"
+  },
+  "ref": {
+    "id": "RULE.C3.SCHEDULING.B_SELECTION",
+    "revision": "4.0.0-rc1",
+    "scope": "TWINMOD.v4"
+  },
+  "section": "localInterface",
+  "value": {
+    "authorityNote": "Provider is a semantic interface or operation reference, not authentication or proof of authority; verify original inputs, context, proof and actual authorization separately.",
+    "expression": {
+      "args": [
+        {
+          "id": "capacity_fits",
+          "resultType": {
+            "definitionRef": {
+              "id": "TYPE.CORE.TRUTH",
+              "revision": "4.0.0-rc1",
+              "scope": "TWINMOD.v4"
+            },
+            "kind": "type",
+            "scopePolicy": "exact",
+            "tag": "ref"
+          },
+          "tag": "variable",
+          "version": "common-1.2-candidate"
+        },
+        {
+          "id": "protected_commitment_preserved",
+          "resultType": {
+            "definitionRef": {
+              "id": "TYPE.CORE.TRUTH",
+              "revision": "4.0.0-rc1",
+              "scope": "TWINMOD.v4"
+            },
+            "kind": "type",
+            "scopePolicy": "exact",
+            "tag": "ref"
+          },
+          "tag": "variable",
+          "version": "common-1.2-candidate"
+        },
+        {
+          "id": "eligible_work",
+          "resultType": {
+            "definitionRef": {
+              "id": "TYPE.CORE.TRUTH",
+              "revision": "4.0.0-rc1",
+              "scope": "TWINMOD.v4"
+            },
+            "kind": "type",
+            "scopePolicy": "exact",
+            "tag": "ref"
+          },
+          "tag": "variable",
+          "version": "common-1.2-candidate"
+        }
+      ],
+      "resultType": {
+        "definitionRef": {
+          "id": "TYPE.CORE.TRUTH",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "kind": "type",
+        "scopePolicy": "exact",
+        "tag": "ref"
+      },
+      "tag": "all",
+      "version": "common-1.2-candidate"
+    },
+    "inputProvider": {
+      "capacity_fits": {
+        "assertion": {
+          "definitionRef": {
+            "id": "RULE.C3.SCHEDULING.B_SELECTION",
+            "revision": "4.0.0-rc1",
+            "scope": "TWINMOD.v4"
+          },
+          "fieldPath": [
+            "capacity_fits"
+          ]
+        },
+        "provider": {
+          "id": "RULE.SCHEDULING.CAPACITY_FITS_SLICE",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "type": {
+          "definitionRef": {
+            "id": "TYPE.CORE.TRUTH",
+            "revision": "4.0.0-rc1",
+            "scope": "TWINMOD.v4"
+          },
+          "kind": "type",
+          "scopePolicy": "exact",
+          "tag": "ref"
+        }
+      },
+      "eligible_work": {
+        "assertion": {
+          "definitionRef": {
+            "id": "RULE.C3.SCHEDULING.B_SELECTION",
+            "revision": "4.0.0-rc1",
+            "scope": "TWINMOD.v4"
+          },
+          "fieldPath": [
+            "eligible_work"
+          ]
+        },
+        "provider": {
+          "id": "RULE.C3.PLANNING.WORK_SELECTION",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "type": {
+          "definitionRef": {
+            "id": "TYPE.CORE.TRUTH",
+            "revision": "4.0.0-rc1",
+            "scope": "TWINMOD.v4"
+          },
+          "kind": "type",
+          "scopePolicy": "exact",
+          "tag": "ref"
+        }
+      },
+      "protected_commitment_preserved": {
+        "assertion": {
+          "definitionRef": {
+            "id": "RULE.C3.SCHEDULING.B_SELECTION",
+            "revision": "4.0.0-rc1",
+            "scope": "TWINMOD.v4"
+          },
+          "fieldPath": [
+            "protected_commitment_preserved"
+          ]
+        },
+        "provider": {
+          "id": "OP.SCHEDULING.ESTABLISH_A_B",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "type": {
+          "definitionRef": {
+            "id": "TYPE.CORE.TRUTH",
+            "revision": "4.0.0-rc1",
+            "scope": "TWINMOD.v4"
+          },
+          "kind": "type",
+          "scopePolicy": "exact",
+          "tag": "ref"
+        }
+      }
+    },
+    "limit": "B 候選可跨週；不新增配額，不重寫 A，不預認啟動或完成。",
+    "operation": {
+      "id": "OP.SCHEDULING.ADJUST_B",
+      "revision": "4.0.0-rc1",
+      "scope": "TWINMOD.v4"
+    },
+    "owner": {
+      "id": "MOD.SCHEDULING",
+      "revision": "4.0.0-rc1",
+      "scope": "TWINMOD.v4"
+    },
+    "parameters": {
+      "capacity_fits": {
+        "definitionRef": {
+          "id": "TYPE.CORE.TRUTH",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "kind": "type",
+        "scopePolicy": "exact",
+        "tag": "ref"
+      },
+      "eligible_work": {
+        "definitionRef": {
+          "id": "TYPE.CORE.TRUTH",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "kind": "type",
+        "scopePolicy": "exact",
+        "tag": "ref"
+      },
+      "protected_commitment_preserved": {
+        "definitionRef": {
+          "id": "TYPE.CORE.TRUTH",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "kind": "type",
+        "scopePolicy": "exact",
+        "tag": "ref"
+      }
+    },
+    "priorRef": {
+      "id": "RULE.C3.SCHEDULING.B_SELECTION",
+      "revision": "4.0.0-rc1",
+      "scope": "TWINMOD.v4"
+    },
+    "ref": {
+      "id": "RULE.C3.SCHEDULING.B_SELECTION",
+      "revision": "4.0.0-rc1",
+      "scope": "TWINMOD.v4"
+    },
+    "result": "necessary_condition_slice",
+    "source": {
+      "line": 25,
+      "line_sha256": "e06437595bb862ec827d48df809113c9c2c8966b6dbd365d5e0047a7a3d9d2fb",
+      "path": "SCHEDULING/SCHEDULE.md",
+      "selector": "不影響應保留的必要投入與安全",
+      "sha256": "15b375b7664540f8e435be362a6cf3f75e4d81dd5880fc92bff6c41f8f2fd7f8"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+
+
+## v3.1 R2｜新能力影響下的規劃審視（候選）
+`RULE.PLANNING.UPGRADE_IMPACT_REVIEW@4.0.0-rc1`（scope `TWINMOD.v4`）
+本規則由 Core 升級審視具體辨認實質影響後按實際 Planning Mode 取用，重用 `OP.PLANNING.DERIVE_AND_REVIEW_PLAN@4.0.0-rc1`，Version-led 且版本交付受影響時另用 `OP.PLANNING.REVIEW_VERSION_ROUTE@4.0.0-rc1`，Shared-ranked 按原 rank authority，不創造排序授權。按現行 REVIEW/MAINTENANCE 審查受影響目的、Task、Check、證據、依賴、方法、資源及 Custom；局部差異不擴成全案重構。候選結果每個實質差異以既有權威原位表示：capability_ref、source/target applicability、affected_plan_ref、effect（retain/simplify/substitute_method/restructure_candidate/retire_candidate/new_opportunity/incompatibility）、authority_ref、disposition（NO_CHANGE/APPLIED/PROPOSED/DEFERRED/BLOCKED）、evidence_or_unknown；非新 Task 狀態或強制持久化 schema。原授權內的等價方法改善直接最小落實，APPLIED 依真實授權、原位寫入及讀回，實質目標、正式義務、共同位階、新選配或衝突須明示替代與待決，保留原核可權威。新機會不直接轉為 Task，不插隊；依 `RULE.PROJECT.APPROVED_PLAN_PRESERVATION@4.0.0-rc1` 及 `RULE.OPERATION.APPROVED_PLAN_EXECUTION_GATE@4.0.0-rc1` 執行。Scheduling、Reporting、Reconciliation、Feedback、Presentation、Collaboration、Reliability、Custom 只在已採 Mode 與真實必要情境依原規則協同。無變化不寫新報告，必要差異原位記錄與簡要告知，後續按正常工作選擇節點處理。

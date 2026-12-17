@@ -1,0 +1,7 @@
+
+
+## TWINMOD.v4|RULE.FEEDBACK.WORK_COMPOSITION|4.0.0-rc1｜共同工作組合原位候選
+本段只聲明下列既有事件／操作在有據規劃或反應情境的可組合語意，不改其他操作，不將 event mapping 等同完整義務工作流。既有 Mode、參數、權威、授權及成果判準保持。
+- `TWINMOD.v4|EVT.FEEDBACK.REVIEW_DUE|4.0.0-rc1` → `TWINMOD.v4|OP.FEEDBACK.FEEDBACK_INTEGRATED_REVIEW|4.0.0-rc1`；PLANNED／MUST；節點 STAGE_RESULT, TASK_CLOSE, DELIVERY_ACCEPTANCE, PERIOD_REVIEW；作用域 WORK_NODE, DELIVERY, PERIOD；Integrated-review 且實際 feedback_review_ref 允許該範圍與節點；不依賴 Reconciliation，不提升 Individual。
+
+承接 R2：Integrated-review 依原配置實讀適用入口、變更、未決、待送達及必要回流，未讀/不可取得為未覆蓋或未知；送達非採納、採納非實作；無需 Reconciliation，與其同節點可共用實證但各自驗收。Individual 只個案 triage/followthrough；Off 不查專屬內容。無實質變化不新建管理文件；未決依原權威與正常規劃承接，不擅自重排。

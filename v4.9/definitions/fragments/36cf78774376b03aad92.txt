@@ -1,0 +1,20 @@
+{
+  "join": "ALL_APPLICABLE",
+  "obligations": [
+    {
+      "id": "OBL.FLOW.FEEDBACK",
+      "revision": "4.0.0-rc1",
+      "scope": "TWINMOD.v4"
+    }
+  ],
+  "owner": {
+    "id": "MOD.FEEDBACK",
+    "revision": "4.0.0-rc1",
+    "scope": "TWINMOD.v4"
+  },
+  "ref": {
+    "id": "WF.FLOW.FEEDBACK_REVIEW_SLICE",
+    "revision": "4.0.0-rc1",
+    "scope": "TWINMOD.v4"
+  }
+}

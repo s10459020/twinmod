@@ -1,0 +1,7 @@
+
+
+## TWINMOD.v4|RULE.REPORTING.WORK_COMPOSITION|4.0.0-rc1｜共同工作組合原位候選
+本段只聲明下列既有事件／操作在有據規劃或反應情境的可組合語意，不改其他操作，不將 event mapping 等同完整義務工作流。既有 Mode、參數、權威、授權及成果判準保持。
+- `TWINMOD.v4|EVT.REPORTING.REPORT_WINDOW|4.0.0-rc1` → `TWINMOD.v4|OP.REPORTING.PRODUCE_PERIODIC_REPORT|4.0.0-rc1`；PLANNED／MUST；節點 REPORT_WINDOW；作用域 PERIOD；periodic=true 且原報告窗口與範圍有據；報告與正式基準分離。
+- `TWINMOD.v4|EVT.REPORTING.FORMAL_REPORT_AUTHORIZATION|4.0.0-rc1` → `TWINMOD.v4|OP.REPORTING.SETTLE_REPORT_BASELINE|4.0.0-rc1`；REACTION／MUST；節點 REPORT_AUTHORIZATION；作用域 WORK_NODE, PERIOD；實際正式報告授權與原基準成立；普通清點不能代替。
+

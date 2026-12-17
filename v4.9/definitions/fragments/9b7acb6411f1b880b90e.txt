@@ -1,0 +1,49 @@
+{
+  "coverage": "bounded candidate",
+  "key": "TYPE.OPERATION.OBSERVED_WRITE_EFFECT",
+  "owner": {
+    "id": "MOD.OPERATION",
+    "revision": "4.0.0-rc1",
+    "scope": "TWINMOD.v4"
+  },
+  "ref": {
+    "id": "TYPE.OPERATION.OBSERVED_WRITE_EFFECT",
+    "revision": "4.0.0-rc1",
+    "scope": "TWINMOD.v4"
+  },
+  "section": "types",
+  "value": {
+    "fieldSpecs": [],
+    "meaning": "R5-C exact bounded TYPE.OPERATION.OBSERVED_WRITE_EFFECT",
+    "owner": {
+      "id": "MOD.OPERATION",
+      "revision": "4.0.0-rc1",
+      "scope": "TWINMOD.v4"
+    },
+    "priorRef": {
+      "id": "TYPE.OPERATION.OBSERVED_WRITE_EFFECT",
+      "revision": "4.0.0-rc1",
+      "scope": "TWINMOD.v4"
+    },
+    "ref": {
+      "id": "TYPE.OPERATION.OBSERVED_WRITE_EFFECT",
+      "revision": "4.0.0-rc1",
+      "scope": "TWINMOD.v4"
+    },
+    "sourceKind": "observed",
+    "typeSpec": {
+      "inner": {
+        "definitionRef": {
+          "id": "TYPE.OPERATION.WRITE_EFFECT",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "kind": "type",
+        "scopePolicy": "exact",
+        "tag": "ref"
+      },
+      "tag": "optional"
+    },
+    "unknownPolicy": "explicit_null_only_for_observed"
+  }
+}

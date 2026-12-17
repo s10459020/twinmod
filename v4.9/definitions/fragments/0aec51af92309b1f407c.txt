@@ -1,0 +1,6 @@
+
+
+## TWINMOD.v4|RULE.RELIABILITY.WORK_COMPOSITION|4.0.0-rc1｜共同工作組合原位候選
+本段只聲明下列既有事件／操作在有據規劃或反應情境的可組合語意，不改其他操作，不將 event mapping 等同完整義務工作流。既有 Mode、參數、權威、授權及成果判準保持。
+- `TWINMOD.v4|EVT.RELIABILITY.RECOVERY_RESULT|4.0.0-rc1` → `TWINMOD.v4|OP.RELIABILITY.REVIEW_RECOVERY_EFFECT|4.0.0-rc1`；REACTION／MUST；節點 RECOVERY_RESULT；作用域 INCIDENT；真實恢復效果，與 Operation 實際驗收、未知副作用分離；原恢復工作流及模式保持。
+

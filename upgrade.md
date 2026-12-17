@@ -1,5 +1,5 @@
-# TWINMOD｜採用與升級入口
+# TWINMOD｜採用與升級
 
-本共享版本為 v2.8。先確認目標版本、當前 Project、原採用契約及合法授權，依 [Core ADOPTION](v2.8/CORE/ADOPTION.md) 與 [Core ARCHITECTURE](v2.8/CORE/ARCHITECTURE.md) 完成模式遷移及驗收。既有較早版本須取得原版本規範與必要遷移契約；若缺原件或等價證據，保留現行合法配置及待決，不以 v2.8 反推歷史模式。
+v4.9.0 請閱讀 [ADOPTION](v4.9/ADOPTION.md) 與 [Core 採用契約](v4.9/spec/CORE/ADOPTION.md)。依 U01–U13 核對原版本、作用域、Mode／Off／Custom、Task／Check、依賴、授權與實際讀回。個案須自行完成合法採用。
 
-[較早版本說明](upgrade-v2.6.md)；本包不提供早期版本的正式規範或完整遷移歷史。
+[ v2.8 升級入口](upgrade-v2.8.md) 保留歷史說明。公開投影的雜湊以 v4.9 清冊為準。

@@ -1,0 +1,20 @@
+{
+  "coverage": "profile-local fact type or invariant check key; no formal owner/authority asserted",
+  "key": "FACT.FLOW.DIAGNOSE_FEASIBLE",
+  "ref": {
+    "id": "FACT.FLOW.DIAGNOSE_FEASIBLE",
+    "revision": "4.0.0-rc1",
+    "scope": "TWINMOD.v4"
+  },
+  "section": "factTypes",
+  "value": {
+    "definitionRef": {
+      "id": "TYPE.CORE.TRUTH",
+      "revision": "4.0.0-rc1",
+      "scope": "TWINMOD.v4"
+    },
+    "kind": "type",
+    "scopePolicy": "exact",
+    "tag": "ref"
+  }
+}

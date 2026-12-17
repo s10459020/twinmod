@@ -1,0 +1,7 @@
+
+
+## TWINMOD.v4|RULE.PLANNING.RECONCILIATION_REVIEW|4.0.0-rc1｜選配的清點後近期規劃審視（聯合 R4 候選）
+選配來源為已生效的原維護／規劃配置或本次明確委託，不增全域 Mode、配置必填欄或清點週期；Planning 與 Reconciliation 均已採才提供本組合，任一 Off 不讀該模組正文，不暗中啟用。普通清點的已確認結果（包括可定位的部分結果及其缺口）是後續審視的實際前置；已選範圍內預期安排，未選不產生義務；配置未知不宣稱已查無需要。不得將時間、對話次數、單純事件或候選投影當已完成。
+`TWINMOD.v4|EVT.PLANNING.CONFIGURED_REVIEW_DUE|4.0.0-rc1` → `TWINMOD.v4|OP.PLANNING.DERIVE_AND_REVIEW_PLAN|4.0.0-rc1`；PLANNED／MUST **僅於原政策明確選用且條件成立**；新事件只表示既有選配審視節點到達，不等同新需求、全面重構或變更授權。前置原位操作：`TWINMOD.v4|OP.RECONCILIATION.EVENT_RECONCILE|4.0.0-rc1`, `TWINMOD.v4|OP.RECONCILIATION.DAILY_INVENTORY|4.0.0-rc1`, `TWINMOD.v4|OP.RECONCILIATION.PERIOD_MAINTENANCE|4.0.0-rc1`。正式 PERIOD_SETTLEMENT 已有規劃校正義務，重用其既有審視，不另做一遍。已採用的必要審視、緊急安全義務及原時間正式義務不受此選配限制。
+實際審視引用 `TWINMOD.v4|RULE.PROJECT.TASK_GRAPH|4.0.0-rc1`，依 TASKS、RECORD、現行 plan/Goal、清點範圍和有效結果推導近期局部有向依賴圖及工作路線：當前／下游、真正必要前置、並行可行工作、WAITING／阻塞、可用成果及實質未知；依需要核對近期 Task/Check、優先與成果用途。圖示按需要呈現，正式依賴、候選關係、方法順序與排程分開，圖外缺口明示。無變更亦可有價值地維持原路線；只提供能支援下一步的結論及必要差異，不每次全案審查、重畫全圖或新增報告。新資訊不等於調度或重排，實質改動仍沿 R7 原核可保全、原權威及實際授權；必要已授權的等價維護可原位處理。Scheduling/Reporting/Feedback/Presentation 等僅按自身 Mode 與實際適用政策協同，不把近期順序當 A/B、成果達成或正式結算。
+清點結果之確認與規劃審視完成分開；部分來源只支援局部有據審視，不能宣告全域充分或已核可修訂。可行獨立工作不中斷，未知保留原責任及接續。已有效審視同一原基準、範圍及前置結果可重用（結構化覆蓋須對應實際前置 evidence_ref）；後續清點同一節點不重複執行。

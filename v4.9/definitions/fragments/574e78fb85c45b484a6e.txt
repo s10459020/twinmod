@@ -1,0 +1,38 @@
+## TWINMOD.v4|RULE.COLLABORATION.HANDOFF_CONTINUITY|4.0.0-rc1｜交付連續性（v3.3 R2 研究候選）
+本節原位深化 DELIVERY、派發、接收及驗收；僅 Collaboration/Delegated、實際合法委派且相關條件成立時生效。原 modes、參數、共同工作組合、原回傳資格、權威與授權保持。本節與下方 mode-delta 為候選實質新增規格，前段 module-contract 為原基準；不重複維護其舊全文。不增加新 Task Type、模式、固定週期、監控、台帳、權限或自動執行。
+
+### 共同資料語意及權威（非強制資料格式）
+- 每個合法交付以作用域/責任專案、delivery 身分、固定需求版本及實際存在的 attempt/run 繫結；尚無 attempt 保留未知，絕不能用不同交付、需求版本、作用域或競爭 attempt 的證據相互覆蓋。來源、觀測範圍、角色、原證據定位與可取得時的時間為可追溯資料。原工作規格/需求與合法執行範圍由原 Project/責任人決定；交付入口只是定位，執行觀測、回傳成果、接收/驗收為不同權威的不同事實。可採等價原欄位與原媒介，不限定 Git/JSON 或名稱。
+- 應分離：(a)需求準備/送出/可見，(b)接單與所知執行狀態，(c)成果回傳/可見接收，(d)原判準下的驗收/採用。ACK 不是正在運行的證據；觀測 RUNNING 不保證此刻活性；工程自述或發布不等於接收、驗收、採用或 Task 結案。這些是可並存、分別有來源的主張，而非全序單一狀態；實際更正、撤回、部分成果、合法新 attempt 由原權威判斷，不設自動單調狀態轉移。
+
+### 原 OP.COLLABORATION.DISPATCH_CONTRACT@4.0.0-rc1 深化
+- 派發時依既有 METHOD.TASK.DELIVERY，確認必要身份、需求版本、可交換的來源/接收位置、原驗收準則、接收方能力及權限；已有同身分有效交付優先接續；只有真實需要的新工作或恢復才依原授權新建 attempt。於跨環境不可直接觀測、長操作或重派/人工介入有實質成本時，在原交付契約就最小可見接單及狀態交換達成可行約定；同步短工作、已有等價直接確認者不另造回執。未知約定先按實際需要查明，非普遍前置。非採用合作方依合法協議參與，不能單方擴張其責任。
+
+### EVT.COLLABORATION.HANDOFF_ACCEPTED@4.0.0-rc1 → OP.COLLABORATION.PUBLISH_ACCEPTANCE@4.0.0-rc1
+- 實際具備接收與合法執行條件、已確認接單，且原交付需要可見回執：接收方在首個需要長時間/大量資源或難直接觀測的操作前，於既有可合法取用入口發布最小接單證據，核對實際可見性與原身分（已知 scope、delivery、request revision、attempt/run、接收狀態、時間/時區或未知、回傳定位）。已有有效等價證據時重用，不必字面 START_ACK 或另立檔。接單證據不自行成立授權、安全、啟動或品質。
+- 若可見回執或前提尚不成立，不冒認已確認、也不將缺回執當未開始；真實寫入未知副作用由 Operation 原契約先核對，已知異常按 Reliability 已採模式處理。安全、權限、原必要協議等前置仍必須滿足；原約定若必須可見回執後才開始，不得默默跳過；否則按真實可行與授權續作不受影響的工作，保留未決與合法替代。回執已成立且前置滿足後可直接續作，無一般性再次人工確認。無實際接單或不需獨立回執時無此新增操作義務。
+
+### EVT.COLLABORATION.HANDOFF_OBSERVATION@4.0.0-rc1 → OP.COLLABORATION.RECONCILE_HANDOFF@4.0.0-rc1
+- 在實際接續、成果節點、收到狀態/回傳或需要協作決策時，有目的地取得最小原權威觀測；以同一 scope、delivery、需求版本、實際 attempt 和來源資格核對當前/最後可信事實。過時入口摘要不能否定同身分有效執行觀測；真實更正須追溯適格權威和對應範圍。多次 attempt 衝突則保留待決，未確認不可合併；合法新 attempt 由原責任判定。缺檔、404、逾時、時距或未見回執只表示本次未取得，不證明未開始、停止、失敗或仍在運行；保留最後可信資訊、觀測限制與需補證據。人員明示已啟動為可定位的報告，不當遠端已讀回回執。
+- 人工介入僅在確知有實際啟動、恢復、資訊補充、重要決策等必要用途時，給精確對象、目的、最小入口與預期回傳。已知接單/人員已報啟動/在途/回傳待驗時不重複給啟動指令；未知應明示必要查證，不重派充當查證；新的真實必要操作不被永久隱藏。結果保存於原合作權威/RECORD（僅必要變化），含可知狀態、未決、實際最小下一步。按原 DELIVERY/WAITING 及已採 Planning 續行獨立可行工作，真正必要等待保持；無背景、強制每輪查詢或固定額外操作。
+
+### 原 OP.COLLABORATION.RECEIVE_AND_VERIFY@4.0.0-rc1 深化
+- 實際回傳沿同身分、確切工程版本與可定位原證據，分開可見回傳、研究/工程接收、Project 判準驗收及採用；分段僅在實際有價值時，局部與限制不當整體完成。角色各自維護原權責，接收端結果不得覆蓋對方實際執行觀測；不要求固定雙狀態欄位或跨 Runtime。保持 `RULE.C3.COLLABORATION.RETURN_ACCEPTANCE@4.0.0-rc1` 的三項必要資格（handoff_binding_matches、actual_evidence_checked、delivery_criteria_satisfied）；Operation 真實查核及 Project 證據資格/正式認列不由 Collaboration 取代。回饋必要下一步與修正，原判準/授權/依賴/未完責任保留。
+
+### 取用及模式組合
+實際 Delegated 派發、接單、狀態調和、回傳時按相關需求取用此具名規則；既有 METHOD.TASK.DELIVERY 的 navigation 可顯式要求本規則，原 WORK_COMPOSITION 之 return/必要等待宣告不改。新增下方兩組有限 owner composition 宣告；事件映射是操作入口，不是已觀測事實、執行、授權或結案。不新增 Session API、通用引擎或狀態機。Operation 實際權限、寫讀及未知副作用依原 `RULE.OPERATION.TASK_INTERACTION@4.0.0-rc1`、`DEC.OPERATION.VERIFY_WRITE_EFFECT@4.0.0-rc1`；必要證據由原 `OP.OPERATION.UNDERSTAND_AND_VERIFY@4.0.0-rc1` 和 `OP.PROJECT.EVIDENCE_ASSESSMENT@4.0.0-rc1`；原 Reliability 實際風險/異常依已採模式；Planning/Feedback/Reconciliation/Scheduling/Reporting/Presentation 皆按既有採用及實際需要，未選不取用。Core 的核可計畫及 Custom 隔離契約不變。非 Delegated 不暴露此具名行為，Cooperative/Interaction 原能力不變。完整 scope TWINMOD.v4，以下兩新增事件映射沿現行 mode-view 修訂 c11-r4 生成，不重新定義既有 Ref。
+
+```json mode-delta
+{"module":"Collaboration","when":{"mode":"Delegated"},"events":{"handoff_accepted":["publish_acceptance"],"handoff_observation":["reconcile_handoff"]},"rule_ref":"TWINMOD.v4|RULE.COLLABORATION.HANDOFF_CONTINUITY|4.0.0-rc1","delivery_navigation_add":["TWINMOD.v4|RULE.COLLABORATION.HANDOFF_CONTINUITY|4.0.0-rc1"]}
+```
+
+
+### R2｜已約定接單的事前組合與狀態反應（原生 owner 聲明）
+原 `RULE.COLLABORATION.WORK_COMPOSITION@4.0.0-rc1` 的兩條行及 `RULE.PROJECT.WORK_COMPOSITION@4.0.0-rc1`、`RULE.OPERATION.WORK_COMPOSITION@4.0.0-rc1`、已採 `RULE.PLANNING.WORK_COMPOSITION@4.0.0-rc1` 保持。此具名規則提供兩個新增、有限的 owner row，僅 Delegated 取用，非第三個流程或管理元素。
+- `EVT.COLLABORATION.HANDOFF_ACCEPTED@4.0.0-rc1` → `OP.COLLABORATION.PUBLISH_ACCEPTANCE@4.0.0-rc1`：PLANNED／MUST／selected_only=true，node kind `HANDOFF_ACCEPTANCE`（接單可見證據節點），scope kind DELIVERY。只有原合法交付約定需要接單可見證據，且確有相應工作安排、作用域、唯一 policy instance 及節點，才投影預期責任。它不是 `DELIVERY_ACCEPTANCE`（成果驗收）或正式 Task/Check，不以一般派發、長操作、任意節點或缺回執自動選用；明確不適用不生責任，已選未知保留未決，無有效節點不猜造。已有等價接單證據仍按原 coverage 語義核查，不重發。
+- 正常規劃依已採 Planning；Planning Off 仍由原合法安排及 Collaboration 供應既有責任，不開啟選配。原交付身份／需求版本／角色／實際 attempt 的來源與約定由宿主從現行交付取得；`scope_ref` 必須可定位同一固定交付及需求版本；`instance_ref` 指向本次約定接單責任，實際 attempt 尚無則未知，不能預認已接單。實際節點到達、受信來源證明接單與原身份/attempt 相符、可見回執約定及前置條件成立才可發布；變更或競爭 attempt 先調和，不跨身分使用覆蓋。工作投影之 current/reached/applicable/prerequisites 等事實須有原可定位證據；原 `work_composition` 的 ready/covered 是合作式宿主投影、非實際證據或授權。已約定必須先可見回執的前置仍保持，未知副作用先依 Operation 處理。不得從 node 或 policy 推出執行開始。
+- `EVT.COLLABORATION.HANDOFF_OBSERVATION@4.0.0-rc1` → `OP.COLLABORATION.RECONCILE_HANDOFF@4.0.0-rc1`：REACTION／MAY，node kind `HANDOFF_OBSERVATION`，scope kind DELIVERY。只有有價值的具體觀測安排才可用該自然節點表示反應機會；不是日常必填節點、事前 policy 或固定輪詢。composition 中只投影 REACTION_ONLY，不產生計畫義務或執行路由；實際接續/回傳/狀態變化/必要決策可直接走已採 Mode 的事件與本 rule，沒有節點也不阻塞。必要異常仍由既有 Reliability、未知副作用由 Operation、真實規劃變化由已採 Planning 按原規則處理。既有 return 及必要等待行保持，沒有 ACK 不自動阻塞真實回傳驗收或獨立工作；只有原契約真實前置、合法授權或具體證據缺口才影響個別責任。
+- `HANDOFF_ACCEPTANCE` 與 `HANDOFF_OBSERVATION` 僅有界組合節點種類，可原位綁定現有工作安排，無需每交付新文件、新 Task、時程、權威或資料 schema。兩行由 Delegated shard 宣告，`Session.work_composition` 使用現有 selected_only 與 REACTION 語意；其餘 Mode 的 shards 不增加任何行、入口或配置。非計畫實際事件可直接依原位規格處理，不以 Python 投影作必要前置。
+
+### R2｜原生替代與個案採用界線
+HC-C01–05 的共同責任由本具名規則完整承接：身分與約定依派發；接單依 publish_acceptance；狀態與必要人工介入依 reconcile_handoff；回傳依 receive_and_verify／原 Project、Operation 資格。接收方原有領域差異、資料、角色、狀態格式、授權、具體交付條件與既有未決仍屬原案。不得把原案已約定的較強條件（例如工作根安全核查、固定共享回執、雙向驗收欄位、保密原件限制）因通用化而撤除。先完成正式版本發布與個案採用，再核對原能力、在途、權威、適用 Mode 及差異，充分承接才移除重複規則；原史料保持。不能因本候選、可取用投影或定義覆蓋認列個案採用或長期履約。

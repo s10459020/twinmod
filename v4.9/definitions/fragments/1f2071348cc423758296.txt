@@ -1,0 +1,5 @@
+
+
+## C12 R11｜RULE.OPERATION.RESOURCE_EVENT（研究候選）
+`RULE.OPERATION.RESOURCE_EVENT@4.0.0-rc1`
+保全實際工具回應、操作/對象/attempt、時間（未知則未知）、已完成/未確認、必要來源與讀寫量（未知不得估作實測）。限額拒絕僅停止受影響操作，不繞限額、不盲目重試；上傳成功但讀回不符保留UNVERIFIED，不宣告完成。疑似競爭不改正式容量或核可規劃。其他已授權且獨立工作可正常繼續。按採用Mode選用Reliability、Collaboration、Planning及Scheduling能力；原R7/R8/R10的正式效果及轉換入口不被本路由取代。

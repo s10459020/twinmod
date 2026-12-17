@@ -1,0 +1,5 @@
+
+
+## C12 R11｜RULE.SCHEDULING.RESOURCE_CAPACITY（研究候選）
+`RULE.SCHEDULING.RESOURCE_CAPACITY@4.0.0-rc1`
+採用Dual-track且實際容量與合法共同作用域已知時依原A/B規則安排；未知容量不擅自扣減、搶占或改排程。保留在途與其他專案有效責任。分流建議不是容量承諾或排程寫入。

@@ -1,0 +1,47 @@
+{
+  "coverage": "bounded candidate",
+  "key": "TYPE.OPERATION.WRITE_EFFECT",
+  "owner": {
+    "id": "MOD.OPERATION",
+    "revision": "4.0.0-rc1",
+    "scope": "TWINMOD.v4"
+  },
+  "ref": {
+    "id": "TYPE.OPERATION.WRITE_EFFECT",
+    "revision": "4.0.0-rc1",
+    "scope": "TWINMOD.v4"
+  },
+  "section": "types",
+  "value": {
+    "fieldSpecs": [],
+    "meaning": "R5-C exact bounded TYPE.OPERATION.WRITE_EFFECT",
+    "owner": {
+      "id": "MOD.OPERATION",
+      "revision": "4.0.0-rc1",
+      "scope": "TWINMOD.v4"
+    },
+    "priorRef": {
+      "id": "TYPE.OPERATION.WRITE_EFFECT",
+      "revision": "4.0.0-rc1",
+      "scope": "TWINMOD.v4"
+    },
+    "ref": {
+      "id": "TYPE.OPERATION.WRITE_EFFECT",
+      "revision": "4.0.0-rc1",
+      "scope": "TWINMOD.v4"
+    },
+    "sourceKind": "enum",
+    "typeSpec": {
+      "constraints": {
+        "enum": [
+          "UNKNOWN",
+          "NOT_APPLIED",
+          "APPLIED"
+        ]
+      },
+      "tag": "scalar",
+      "type": "string"
+    },
+    "unknownPolicy": "no_implicit_unknown"
+  }
+}

@@ -1,0 +1,7 @@
+
+
+## TWINMOD.v4|RULE.RECONCILIATION.WORK_COMPOSITION|4.0.0-rc1｜共同工作組合原位候選
+本段只聲明下列既有事件／操作在有據規劃或反應情境的可組合語意，不改其他操作，不將 event mapping 等同完整義務工作流。既有 Mode、參數、權威、授權及成果判準保持。
+- `TWINMOD.v4|EVT.RECONCILIATION.SPECIFIED_NODE|4.0.0-rc1` → `TWINMOD.v4|OP.RECONCILIATION.EVENT_RECONCILE|4.0.0-rc1`；PLANNED／MUST；節點 STAGE_RESULT, TASK_CLOSE, DELIVERY_ACCEPTANCE；作用域 WORK_NODE, DELIVERY；原採用的階段/指定維護政策允許，範圍與預期成果節點由正常規劃導出；非每日、週期或正式 milestone 清算的替代。
+
+承接 R2 透明覆蓋：已觸發清點明示實際作用域、原基準及所讀有效來源、已處置／未決及接續；同一基準與範圍有效覆蓋重用，不把列舉當內容已讀，不冒認無新需求。共享證據可重用但不同責任仍由原 owner 驗收。Feedback 只在已採且適用時按自身模式獨立操作；不強制整合、不改 A/B、報告基準、正式結案或週清算。普通結果一行足夠，不另建清冊。

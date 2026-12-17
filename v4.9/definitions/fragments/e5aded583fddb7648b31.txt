@@ -1,0 +1,5 @@
+
+
+## C12 R11｜RULE.RELIABILITY.RESOURCE_MONITOR（研究候選）
+`RULE.RELIABILITY.RESOURCE_MONITOR@4.0.0-rc1`
+僅在實際授權且可執行的觀測機會記錄必要事件及讀寫量，保留來源與時間；無真實觀測機會不宣告背景監測、不中斷正常工作、不新增自動探測或跨案收集。

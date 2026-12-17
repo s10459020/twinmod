@@ -1,0 +1,5 @@
+
+
+## C12 R11｜RULE.PLANNING.RESOURCE_ALTERNATIVES（研究候選）
+`RULE.PLANNING.RESOURCE_ALTERNATIVES@4.0.0-rc1`
+按真實需求比較直接處理、必要增量、工程環境協作及合法延後。以成果充分性、全端成本（移轉成本亦計）、實際可用條件及原核可目標裁決；等待不計作有效工程工時。無成本量測不假定節省；不改既有核可位階。

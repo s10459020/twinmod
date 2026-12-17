@@ -1,0 +1,15 @@
+{
+  "coverage": "natural-language interface contract, not executable",
+  "key": "IFACE.FOUNDATION.VERIFY_SLICE",
+  "ref": {
+    "id": "IFACE.FOUNDATION.VERIFY_SLICE",
+    "revision": "4.0.0-rc1",
+    "scope": "TWINMOD.v4"
+  },
+  "section": "foundation",
+  "value": {
+    "contract": "|IFACE.FOUNDATION.VERIFY_SLICE|原意圖/主張、實際 observation、證明資格/判準→有界 verdict 與證據|E/S 共用表達；原權威裁決（Project、Operation、GGK 等）|讀回正確即全部成果成立|",
+    "source_sha256": "707b7a5661b0242f95744ababb7af206f47c02f1d3c87bf7d3d84742051e9115",
+    "usage": "optional when needed; no new stage or authority"
+  }
+}

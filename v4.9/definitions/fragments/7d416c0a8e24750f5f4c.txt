@@ -1,0 +1,8 @@
+
+
+## TWINMOD.v4|RULE.PROJECT.WORK_COMPOSITION|4.0.0-rc1｜共同工作組合原位候選
+本段只聲明下列既有事件／操作在有據規劃或反應情境的可組合語意，不改其他操作，不將 event mapping 等同完整義務工作流。既有 Mode、參數、權威、授權及成果判準保持。
+- `TWINMOD.v4|EVT.PROJECT.LIFECYCLE_CHANGE|4.0.0-rc1` → `TWINMOD.v4|OP.PROJECT.LIFECYCLE_RECORD|4.0.0-rc1`；PLANNED／MUST；節點 STATE_CHANGE, STAGE_RESULT, TASK_CLOSE；作用域 WORK_NODE；實際狀態變動或原已成立責任；原位狀態有變才更新，無變不新建紀錄。
+
+工作狀態有效性（承接未發布 R2）：在真正工作開始、恢復、狀態或成果變更及結案，維持與本工作相關的已知必要狀態、原核可基準、依賴、在途、必要交付與未決；沒有變化不重寫。只對已有合法責任取相關權威及變更；不做未採用清點的旁路、全案掃描或新台帳。暫停／結案與原在途保全依原契約。
+共同組合：原權威工作基準（project, plan_ref, basis, work_ref）、現行採用 profile 與實際 scope 先定位。節點只引用原 Task/Check/階段成果、交付、日曆義務或真實事件（node_ref, instance_ref, scope_kind, scope_ref, source_ref, kind）；不是新 Task/依賴。預期責任由 owner 聲明和已生效政策導出，policy_ref、scope_kind 及實例 instance_ref 必須可追溯；同一責任身分以 project/owner/event/operation/instance/scope kind/scope 為準。配置已明確提供政策 Ref（如 feedback_review_ref）時，該繫結須取其原來源，基準和節點變更需重新核對，不暗中消失或自動改成完成。不存在合法配置或自然節點保留未決，不造週期或拆 Task。只保存原規劃中不能重建的必要引用；不建立第二權威。Planning Off 由原合法規劃權威提供，普通工作不必立案。

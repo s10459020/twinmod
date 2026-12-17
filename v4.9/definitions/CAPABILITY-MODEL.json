@@ -1,0 +1,329 @@
+{
+  "$defs": {
+    "active_module_binding": {
+      "additionalProperties": false,
+      "properties": {
+        "authorization_ref": {
+          "$ref": "#/$defs/ref"
+        },
+        "capability_bindings": {
+          "description": "Explicit provider assignment for the atomic capabilities consumed by this Project; use an empty array only when no Project capability-domain responsibility is provided.",
+          "items": {
+            "$ref": "#/$defs/capability_assignment"
+          },
+          "type": "array",
+          "uniqueItems": true
+        },
+        "definition_ref": {
+          "$ref": "#/$defs/ref"
+        },
+        "mode": {
+          "minLength": 1,
+          "not": {
+            "const": "Off"
+          },
+          "type": "string"
+        },
+        "module_ref": {
+          "$ref": "#/$defs/ref"
+        },
+        "params": {
+          "type": "object"
+        },
+        "resource_refs": {
+          "items": {
+            "$ref": "#/$defs/ref"
+          },
+          "type": "array",
+          "uniqueItems": true
+        },
+        "scope": {
+          "minLength": 1,
+          "type": "string"
+        }
+      },
+      "required": [
+        "module_ref",
+        "definition_ref",
+        "mode",
+        "scope",
+        "capability_bindings"
+      ],
+      "type": "object"
+    },
+    "capability_assignment": {
+      "additionalProperties": false,
+      "properties": {
+        "capability_ref": {
+          "$ref": "#/$defs/ref"
+        },
+        "condition_ref": {
+          "$ref": "#/$defs/ref"
+        },
+        "role": {
+          "enum": [
+            "primary",
+            "contributor"
+          ]
+        }
+      },
+      "required": [
+        "capability_ref",
+        "role"
+      ],
+      "type": "object"
+    },
+    "off_module_binding": {
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "const": "Off"
+        },
+        "module_ref": {
+          "$ref": "#/$defs/ref"
+        },
+        "scope": {
+          "minLength": 1,
+          "type": "string"
+        }
+      },
+      "required": [
+        "module_ref",
+        "mode"
+      ],
+      "type": "object"
+    },
+    "ref": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "revision": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "scope": {
+          "minLength": 1,
+          "type": "string"
+        }
+      },
+      "required": [
+        "scope",
+        "id",
+        "revision"
+      ],
+      "type": "object"
+    }
+  },
+  "authority": {
+    "binding": "Project CONFIG (唯一權威)",
+    "domain_definition": "Core CAPABILITIES.md / this model",
+    "profile": "read-only derived view; no independent identity, revision or persisted truth"
+  },
+  "baseline_domains": [
+    {
+      "applicability": "every Project",
+      "capabilities": [
+        "TWINMOD.v4|CAP.GOVERNANCE.PROJECT_AUTHORITY|4.0.0-rc2.1"
+      ],
+      "default_primary_provider": "TWINMOD.v4|MOD.PROJECT|4.0.0-rc2.1",
+      "name": "Governance",
+      "ref": "TWINMOD.v4|CAP.DOMAIN.GOVERNANCE|4.0.0-rc2.1"
+    },
+    {
+      "applicability": "when research, design, development recommendations or development-work selection obligations exist; formal Project decisions belong to Governance",
+      "capabilities": [
+        "TWINMOD.v4|CAP.DEVELOPMENT.DIRECTION_AND_WORK_SELECTION|4.0.0-rc2.1"
+      ],
+      "default_primary_provider": "TWINMOD.v4|MOD.PLANNING|4.0.0-rc2.1",
+      "name": "Development",
+      "ref": "TWINMOD.v4|CAP.DOMAIN.DEVELOPMENT|4.0.0-rc2.1",
+      "substitution": "another peer Module only when its adopted Definition explicitly exports the complete atomic responsibility and is bound in CONFIG"
+    },
+    {
+      "applicability": "when formal Tasks exist",
+      "capabilities": [
+        "TWINMOD.v4|CAP.WORK.TASK_FLOW_DEFINITION|4.0.0-rc2.1",
+        "TWINMOD.v4|CAP.WORK.ACTUAL_EXECUTION|4.0.0-rc2.1"
+      ],
+      "default_primary_providers": {
+        "TWINMOD.v4|CAP.WORK.ACTUAL_EXECUTION|4.0.0-rc2.1": "TWINMOD.v4|MOD.OPERATION|4.0.0-rc2.1",
+        "TWINMOD.v4|CAP.WORK.TASK_FLOW_DEFINITION|4.0.0-rc2.1": "TWINMOD.v4|MOD.PROJECT|4.0.0-rc2.1"
+      },
+      "execution_condition": "bind an execution provider when a Task requires actual operation; Project Flow does not itself execute work",
+      "name": "Work",
+      "ref": "TWINMOD.v4|CAP.DOMAIN.WORK|4.0.0-rc2.1"
+    },
+    {
+      "applicability": "formal Task acceptance only; Project-level direction and lifecycle decisions belong to Governance",
+      "capabilities": [
+        "TWINMOD.v4|CAP.REVIEW.TASK_ACCEPTANCE|4.0.0-rc2.1"
+      ],
+      "default_primary_provider": "TWINMOD.v4|MOD.PROJECT|4.0.0-rc2.1",
+      "name": "Task Review and Acceptance",
+      "ref": "TWINMOD.v4|CAP.DOMAIN.REVIEW|4.0.0-rc2.1",
+      "supplement": "professional Module owners may provide their own quality criteria; Outcome Target/Coverage is not required for Task acceptance"
+    },
+    {
+      "applicability": "each of interaction, cooperation and formal handoff applies independently according to its actual responsibility; single-actor with no coordination obligation is not applicable",
+      "capabilities": [
+        "TWINMOD.v4|CAP.COORDINATION.INTERACTION|4.0.0-rc2.1",
+        "TWINMOD.v4|CAP.COORDINATION.COOPERATION|4.0.0-rc2.1",
+        "TWINMOD.v4|CAP.COORDINATION.HANDOFF|4.0.0-rc2.1"
+      ],
+      "default_primary_provider": "TWINMOD.v4|MOD.COLLABORATION|4.0.0-rc2.1",
+      "name": "Coordination",
+      "not_applicable": "single-actor scope with no coordination obligation may be marked not applicable with reason",
+      "ref": "TWINMOD.v4|CAP.DOMAIN.COORDINATION|4.0.0-rc2.1"
+    },
+    {
+      "applicability": "basic safety and formal evidence integrity as applicable; known recovery and advanced diagnosis independently conditional",
+      "capabilities": [
+        "TWINMOD.v4|CAP.ASSURANCE.BASIC_SAFE_OPERATION|4.0.0-rc2.1",
+        "TWINMOD.v4|CAP.ASSURANCE.EVIDENCE_INTEGRITY|4.0.0-rc2.1",
+        "TWINMOD.v4|CAP.ASSURANCE.ANOMALY_RECOVERY|4.0.0-rc2.1",
+        "TWINMOD.v4|CAP.ASSURANCE.ANOMALY_DIAGNOSIS|4.0.0-rc2.1"
+      ],
+      "conditional": "Recovery supports known recovery only; Reactive/Instrumented also support diagnosis. Absence does not remove Operation/Project baseline obligations.",
+      "default_primary_providers": {
+        "TWINMOD.v4|CAP.ASSURANCE.ANOMALY_DIAGNOSIS|4.0.0-rc2.1": "TWINMOD.v4|MOD.RELIABILITY|4.0.0-rc2.1",
+        "TWINMOD.v4|CAP.ASSURANCE.ANOMALY_RECOVERY|4.0.0-rc2.1": "TWINMOD.v4|MOD.RELIABILITY|4.0.0-rc2.1",
+        "TWINMOD.v4|CAP.ASSURANCE.BASIC_SAFE_OPERATION|4.0.0-rc2.1": "TWINMOD.v4|MOD.OPERATION|4.0.0-rc2.1",
+        "TWINMOD.v4|CAP.ASSURANCE.EVIDENCE_INTEGRITY|4.0.0-rc2.1": "TWINMOD.v4|MOD.PROJECT|4.0.0-rc2.1"
+      },
+      "name": "Assurance",
+      "ref": "TWINMOD.v4|CAP.DOMAIN.ASSURANCE|4.0.0-rc2.1"
+    }
+  ],
+  "binding_contract": {
+    "active_binding_optional_semantics": [
+      "params",
+      "resource_refs (exact resource Refs)",
+      "authorization_ref (exact authorization Ref)"
+    ],
+    "active_binding_required_semantics": [
+      "module_ref (exact scope/id/revision)",
+      "definition_ref (exact scope/id/revision)",
+      "one local mode string",
+      "effective scope",
+      "capability_bindings (required array; empty only when this binding supplies no applicable Project Domain responsibility)"
+    ],
+    "capability_assignment": {
+      "constraints": [
+        "Exact Domain Ref must occur once in the bound provider Definition domain_capability_exports and selected local Mode must be eligible; names/defaults do not prove supply",
+        "At most one primary per exact effective scope and atomic capability across potentially overlapping conditions; every applicable responsibility requires exactly one valid primary in the current CONFIG context",
+        "Contributors cannot replace the primary or establish competing authority; no assignment grants authorization",
+        "Duplicate assignments are invalid; different Domain atomic responsibilities may use distinct providers"
+      ],
+      "optional": [
+        "condition_ref"
+      ],
+      "required": [
+        "capability_ref",
+        "role"
+      ],
+      "role_enum": [
+        "primary",
+        "contributor"
+      ]
+    },
+    "condition_resolution": {
+      "admission": "Reject same-scope same-capability primary pairs with potential overlap even if one is currently false. Evaluate current applicability and valid primary coverage separately. Conditions may restrict supply but cannot erase Domain applicability, obligations or authorization.",
+      "declaration_shape": "In the existing Definition, a named condition has exact Ref and tests; each test identifies module_ref (exact Ref), scope (canonical effective scope), field (mode or declared finite scalar provider-local field), allowed_values (nonempty distinct typed scalars). No conditions are required when no condition_ref is used.",
+      "evaluation": "Resolve the pinned conditions and their referenced bindings in the same current CONFIG snapshot; all tests must match (AND); allowed values are OR. Missing, ambiguous, Off, invalid, unauthorized or unknown reference/value is not satisfied (unknown/invalid, not false proof). A known valid different value is false. An unconditional assignment is true only subject to all other admission rules.",
+      "overlap": "For two valid predicates in the same capability and exact effective scope, compare canonical selectors. Disjoint only if at least one shared selector has disjoint allowed-value sets; otherwise treat as potentially overlapping. Unconditional intersects every valid predicate. Unresolved/unsupported predicates cannot prove disjointness and are invalid; do not infer exclusivity from different condition IDs, provider names or other unstated constraints.",
+      "predicate": "A finite conjunction of tests on exact Module Ref, exact effective scope, and a declared scalar CONFIG mode or provider-local finite field (in params). Each test allows a nonempty set of exact typed values from that declared field domain. The same canonical selector must occur only once; no recursive capability predicates, arbitrary expressions, negation or scripts. A named condition must state its tests in its existing Definition; no mandatory condition file.",
+      "source": "Optional condition_ref resolves by exact scope/id/revision to a named condition in the bound provider Definition (or an explicitly pinned condition in an adopted, authorized Definition referenced by it). No global registry, free text, current Task state, external fact, Profile or new CONFIG truth. Omission means unconditional."
+    },
+    "module_binding_authority": "Project CONFIG only",
+    "no_fixed_module_bundle": true,
+    "off_binding": {
+      "allowed_semantics": [
+        "module_ref",
+        "mode",
+        "scope if needed to identify the Off boundary"
+      ],
+      "forbidden_semantics": [
+        "definition_ref used for runtime",
+        "params",
+        "capability assignments",
+        "business resources or authorization for the Off module"
+      ],
+      "meaning": "zero adopted capability",
+      "mode": "Off"
+    },
+    "ref_resolution": "CONFIG Ref objects are exact scope/id/revision triples; compare the triple to the catalog/Definition canonical scope|id|revision string, not just the ID. No implicit latest revision or alias fallback.",
+    "scope_resolution": {
+      "dependency": "For direct binding dependencies use the consuming binding effective scope; explicit scope condition must equal it and the provider effective scope. Cross-scope consumption is not supplied by direct matching; existing explicit authorized cross-scope relationship is separately required, never an implicit match.",
+      "identity": "Effective scope is an exact nonempty canonical scope identifier resolved by the existing Project authority. Equality is literal and case-sensitive after authority resolution; no prefix, wildcard, path hierarchy, implicit inheritance or alias expansion. Ref.scope is identifier namespace, not the binding effective scope.",
+      "module_instance": "One binding and one local Mode per stable Module identity (Ref scope + id) in the Project CONFIG; revision is a pin, not a new instance. No duplicate binding including Off or alternate revision. Distinct actual instances need distinct stable Module identities.",
+      "off": "Omitted Off scope denotes the Module not adopted in this Project; explicit Off scope identifies the boundary, never supplies capability. Off conflicts with any other binding of that same Module Ref.",
+      "unknown": "Unresolved or ambiguous scope never matches and cannot prove disjointness."
+    },
+    "unknown_handling": "missing, unreadable, conflicting or unknown binding is not Off and is not satisfied"
+  },
+  "contract_ref": "TWINMOD.v4|V4.CORE.CAPABILITY_DOMAIN|4.0.0-rc2.1",
+  "domain_export_contract": {
+    "authority": "provider Module Definition only; the domain list and REF-CATALOG identify responsibilities, not supply",
+    "declaration": "Each provider Definition declares domain_capability_exports as a JSON object; capability_ref is exact Domain Ref, local_capabilities are conjunctive owner-local identifiers, modes are explicit eligible local Modes, responsibility and applicability define the bounded responsibility. Other provider Definitions including Custom may export the same Domain Ref only with equivalent full responsibility.",
+    "granularity": "Atomic means independently bindable responsibility, not indivisible method. Local identifiers may jointly realize an atomic responsibility and may be reused for distinct responsibilities; not all local capabilities belong to a Domain. One declaration per Domain Ref per provider Definition; CONFIG alone assigns actual primary.",
+    "resolution": "Locate bound Definition; require exactly one matching declaration per capability_ref within it and selected mode in modes; all original scope, condition, requires, resources and authorization obligations still apply. A contributor does not replace primary. Mode Catalog exports remain existing rule/method/component exports; no inference from their names. Off or missing declaration never supplies a capability."
+  },
+  "optional_peer_domains": [
+    {
+      "baseline": false,
+      "boundary": "four distinct optional responsibilities; Standard is the approved provider-local Mode; adoption is opt-in through the Project CONFIG; no replacement of Project Task acceptance",
+      "capabilities": [
+        "TWINMOD.v4|CAP.OUTCOME.DEFINITION|4.0.0-rc2.1",
+        "TWINMOD.v4|CAP.OUTCOME.TARGET_COVERAGE|4.0.0-rc2.1",
+        "TWINMOD.v4|CAP.OUTCOME.ASSESSMENT|4.0.0-rc2.1",
+        "TWINMOD.v4|CAP.OUTCOME.PROGRESS|4.0.0-rc2.1"
+      ],
+      "default_primary_provider": "TWINMOD.v4|MOD.OUTCOME|4.0.0-rc2.1",
+      "name": "Outcome Management",
+      "ref": "TWINMOD.v4|CAP.DOMAIN.OUTCOME_MANAGEMENT|4.0.0-rc2.1"
+    }
+  ],
+  "profile_view": {
+    "derived_from": [
+      "Project CONFIG",
+      "provider Module Definition/revision",
+      "provider local Mode and exports",
+      "this Capability Domain definition"
+    ],
+    "independent_id_or_revision": false,
+    "independent_persistence_or_authority": false,
+    "may_present": [
+      "domain applicability",
+      "atomic capability coverage",
+      "primary provider",
+      "contributors",
+      "mode/scope",
+      "unsatisfied or unknown responsibility"
+    ],
+    "read_only": true,
+    "ref": "TWINMOD.v4|V4.CORE.CAPABILITY_PROFILE_VIEW|4.0.0-rc2.1 (definition contract Ref only; not a Profile instance ID)",
+    "staleness": "any CONFIG or provider Definition change requires re-derivation; a cached view never overrides its sources"
+  },
+  "release": "4.0.0-rc2.1",
+  "requires_binding_semantics": {
+    "capability_refs": "Require every named atomic capability explicitly assigned by that binding, eligible in the pinned Definition and selected Mode, with role primary, true condition and valid dependencies/authority; contributors alone never satisfy this Domain capability dependency. Unknown, conflicting or unproven assignments do not satisfy.",
+    "conjunction": "all provider entries and all condition fields must match",
+    "disjunction": "An allowed-value array is OR only for scalar fields; capability_refs is ALL-of.",
+    "empty_object": "no additional binding dependency",
+    "evaluation_source": "Project CONFIG directly; never a stored Capability Profile",
+    "off_or_unknown": "does not satisfy the dependency",
+    "provider_key": "Short Module ID only when uniquely resolved to the exact adopted Module Ref in the declaring Definition scope; otherwise exact Module Ref. Cross-scope and Custom references use exact Module Ref.",
+    "replaces": "requires_profile",
+    "resolution_order": "Resolve exact CONFIG identity, Off and scope, Definition/revision, Mode and params, exports and assignments/conditions, primary conflicts and required dependencies/resources/authorization; dependency cycles are invalid. A condition may read validated scalar CONFIG fields only, not recursively evaluate capabilities.",
+    "scope": "Direct dependency requires the same exact effective scope as the consumer; any explicit scope condition must also match. No implicit inheritance.",
+    "supported_fields": "mode, scope, capability_refs, and provider-local finite CONFIG fields explicitly declared by that provider Definition (e.g. periodic). Provider-local fields resolve in params; no second root-field truth. Unknown fields are invalid.",
+    "value_resolution": "Exact typed equality (no string/number/boolean coercion); scalar or nonempty allowed-value array for mode, scope and provider-local fields; capability_refs is an ALL-of list of exact atomic Domain Refs, not an OR value array."
+  },
+  "schema_dialect": "JSON Schema Draft 2020-12 fragments are provided under $defs for CONFIG binding entries; this file as a whole is a structured capability model, not a schema for itself.",
+  "source_policy": "Semantic contract only; it does not mandate a new CONFIG file format, registry, runtime, service or execution engine. Existing unique CONFIG remains the only binding authority.",
+  "status": "release",
+  "title": "TWINMOD v4 Capability Domains and Binding Contract"
+}

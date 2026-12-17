@@ -1,0 +1,15 @@
+{
+  "coverage": "natural-language interface contract, not executable",
+  "key": "IFACE.FOUNDATION.BINDING_SLICE",
+  "ref": {
+    "id": "IFACE.FOUNDATION.BINDING_SLICE",
+    "revision": "4.0.0-rc1",
+    "scope": "TWINMOD.v4"
+  },
+  "section": "foundation",
+  "value": {
+    "contract": "|IFACE.FOUNDATION.BINDING_SLICE|必要規範/資源引用、版本、原採用證據與消費範圍→精確使用關係及語意/相容依據|正式採用由 Core/原業務責任及個案權威；普通方法由消費者按既有契約|引用即採用；變更即跨案同步|",
+    "source_sha256": "707b7a5661b0242f95744ababb7af206f47c02f1d3c87bf7d3d84742051e9115",
+    "usage": "optional when needed; no new stage or authority"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "coverage": "natural-language interface contract, not executable",
+  "key": "IFACE.FOUNDATION.APPLICABILITY_SLICE",
+  "ref": {
+    "id": "IFACE.FOUNDATION.APPLICABILITY_SLICE",
+    "revision": "4.0.0-rc1",
+    "scope": "TWINMOD.v4"
+  },
+  "section": "foundation",
+  "value": {
+    "contract": "|IFACE.FOUNDATION.APPLICABILITY_SLICE|片段、消費目的、實際配置/環境/範圍→適用/不適用/未知及缺口|消費模組或 Project 按自身規則；S/E/R|候選即正式規則；適用即授權|",
+    "source_sha256": "707b7a5661b0242f95744ababb7af206f47c02f1d3c87bf7d3d84742051e9115",
+    "usage": "optional when needed; no new stage or authority"
+  }
+}

@@ -1,0 +1,6 @@
+
+
+## TWINMOD.v4|RULE.PRESENTATION.WORK_COMPOSITION|4.0.0-rc1｜共同工作組合原位候選
+本段只聲明下列既有事件／操作在有據規劃或反應情境的可組合語意，不改其他操作，不將 event mapping 等同完整義務工作流。既有 Mode、參數、權威、授權及成果判準保持。
+- `TWINMOD.v4|EVT.PRESENTATION.EXPECTATION_DUE|4.0.0-rc1` → `TWINMOD.v4|OP.PRESENTATION.FORETHOUGHT_BEFORE|4.0.0-rc1`；PLANNED／MUST；節點 PRESENTATION_EXPECTATION；作用域 WORK_NODE, PERIOD；Forethought 且原 expectation_trigger_ref 與 forethought_scope_ref 已配置、實際適用；不是所有 Task 強制呈現。
+

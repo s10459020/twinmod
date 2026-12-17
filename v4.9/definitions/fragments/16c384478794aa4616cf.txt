@@ -1,0 +1,6 @@
+
+
+## TWINMOD.v4|RULE.CORE.WORK_COMPOSITION|4.0.0-rc1｜共同工作組合原位候選
+本段只聲明下列既有事件／操作在有據規劃或反應情境的可組合語意，不改其他操作，不將 event mapping 等同完整義務工作流。既有 Mode、參數、權威、授權及成果判準保持。
+- `TWINMOD.v4|EVT.CORE.ADOPTION_OR_RESTRUCTURE|4.0.0-rc1` → `TWINMOD.v4|OP.CORE.ADOPTION_READBACK|4.0.0-rc1`；PLANNED／MUST；節點 ADOPTION_READBACK；作用域 WORK_NODE；已依法進行正式採用／遷移，實際讀回才生效；原採用順序及其他必要操作不由此單項代替。
+

@@ -1,0 +1,1877 @@
+{
+  "TWINMOD.v4|BIND.C4.COLLABORATION|4.0.0-rc2.1": {
+    "kind": "binding",
+    "locations": [
+      {
+        "path": "definitions/MODE-CATALOG.json",
+        "selector": "/Collaboration.Cooperative/bindings"
+      },
+      {
+        "path": "definitions/MODE-CATALOG.json",
+        "selector": "/Collaboration.Delegated/bindings"
+      },
+      {
+        "path": "definitions/MODE-CATALOG.json",
+        "selector": "/Collaboration.Interaction/bindings"
+      }
+    ],
+    "owner": "Collaboration"
+  },
+  "TWINMOD.v4|BIND.C4.CORE|4.0.0-rc2.1": {
+    "kind": "binding",
+    "locations": [
+      {
+        "path": "definitions/MODE-CATALOG.json",
+        "selector": "/Core.System/bindings"
+      }
+    ],
+    "owner": "Core"
+  },
+  "TWINMOD.v4|BIND.C4.FEEDBACK|4.0.0-rc2.1": {
+    "kind": "binding",
+    "locations": [
+      {
+        "path": "definitions/MODE-CATALOG.json",
+        "selector": "/Feedback.Individual/bindings"
+      },
+      {
+        "path": "definitions/MODE-CATALOG.json",
+        "selector": "/Feedback.Integrated-review/bindings"
+      }
+    ],
+    "owner": "Feedback"
+  },
+  "TWINMOD.v4|BIND.C4.OPERATION|4.0.0-rc2.1": {
+    "kind": "binding",
+    "locations": [
+      {
+        "path": "definitions/MODE-CATALOG.json",
+        "selector": "/Operation.Goal-led/bindings"
+      },
+      {
+        "path": "definitions/MODE-CATALOG.json",
+        "selector": "/Operation.Outcome-led/bindings"
+      },
+      {
+        "path": "definitions/MODE-CATALOG.json",
+        "selector": "/Operation.Project-led/bindings"
+      },
+      {
+        "path": "definitions/MODE-CATALOG.json",
+        "selector": "/Operation.Standard/bindings"
+      }
+    ],
+    "owner": "Operation"
+  },
+  "TWINMOD.v4|BIND.C4.PLANNING|4.0.0-rc2.1": {
+    "kind": "binding",
+    "locations": [
+      {
+        "path": "definitions/MODE-CATALOG.json",
+        "selector": "/Planning.Progressive/bindings"
+      },
+      {
+        "path": "definitions/MODE-CATALOG.json",
+        "selector": "/Planning.Version-led/bindings"
+      }
+    ],
+    "owner": "Planning"
+  },
+  "TWINMOD.v4|BIND.C4.PRESENTATION|4.0.0-rc2.1": {
+    "kind": "binding",
+    "locations": [
+      {
+        "path": "definitions/MODE-CATALOG.json",
+        "selector": "/Presentation.Basic/bindings"
+      },
+      {
+        "path": "definitions/MODE-CATALOG.json",
+        "selector": "/Presentation.Development/bindings"
+      },
+      {
+        "path": "definitions/MODE-CATALOG.json",
+        "selector": "/Presentation.Forethought/bindings"
+      }
+    ],
+    "owner": "Presentation"
+  },
+  "TWINMOD.v4|BIND.C4.PROJECT|4.0.0-rc2.1": {
+    "kind": "binding",
+    "locations": [
+      {
+        "path": "definitions/MODE-CATALOG.json",
+        "selector": "/Project.Standard/bindings"
+      }
+    ],
+    "owner": "Project"
+  },
+  "TWINMOD.v4|BIND.C4.RECONCILIATION|4.0.0-rc2.1": {
+    "kind": "binding",
+    "locations": [
+      {
+        "path": "definitions/MODE-CATALOG.json",
+        "selector": "/Reconciliation.Maintenance/bindings"
+      },
+      {
+        "path": "definitions/MODE-CATALOG.json",
+        "selector": "/Reconciliation.Settlement/bindings"
+      }
+    ],
+    "owner": "Reconciliation"
+  },
+  "TWINMOD.v4|BIND.C4.RELIABILITY|4.0.0-rc2.1": {
+    "kind": "binding",
+    "locations": [
+      {
+        "path": "definitions/MODE-CATALOG.json",
+        "selector": "/Reliability.Instrumented/bindings"
+      },
+      {
+        "path": "definitions/MODE-CATALOG.json",
+        "selector": "/Reliability.Reactive/bindings"
+      },
+      {
+        "path": "definitions/MODE-CATALOG.json",
+        "selector": "/Reliability.Recovery/bindings"
+      }
+    ],
+    "owner": "Reliability"
+  },
+  "TWINMOD.v4|BIND.C4.REPORTING|4.0.0-rc2.1": {
+    "kind": "binding",
+    "locations": [
+      {
+        "path": "definitions/MODE-CATALOG.json",
+        "selector": "/Reporting.Standard/bindings"
+      }
+    ],
+    "owner": "Reporting"
+  },
+  "TWINMOD.v4|BIND.C4.SCHEDULING|4.0.0-rc2.1": {
+    "kind": "binding",
+    "locations": [
+      {
+        "path": "definitions/MODE-CATALOG.json",
+        "selector": "/Scheduling.Dual-track/bindings"
+      }
+    ],
+    "owner": "Scheduling"
+  },
+  "TWINMOD.v4|EVT.COLLABORATION.HANDOFF_ACCEPTED|4.0.0-rc2.1": {
+    "kind": "event",
+    "locations": [
+      {
+        "field": "event_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.COLLABORATION.HANDOFF_CONTINUITY|4.0.0-rc2.1",
+        "selector": "/Collaboration.Delegated/composition/2"
+      }
+    ],
+    "owner": "Collaboration"
+  },
+  "TWINMOD.v4|EVT.COLLABORATION.HANDOFF_OBSERVATION|4.0.0-rc2.1": {
+    "kind": "event",
+    "locations": [
+      {
+        "field": "event_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.COLLABORATION.HANDOFF_CONTINUITY|4.0.0-rc2.1",
+        "selector": "/Collaboration.Delegated/composition/3"
+      }
+    ],
+    "owner": "Collaboration"
+  },
+  "TWINMOD.v4|EVT.COLLABORATION.NECESSARY_WAIT_DUE|4.0.0-rc2.1": {
+    "kind": "event",
+    "locations": [
+      {
+        "field": "event_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.COLLABORATION.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Collaboration.Cooperative/composition/0"
+      },
+      {
+        "field": "event_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.COLLABORATION.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Collaboration.Delegated/composition/1"
+      },
+      {
+        "field": "event_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.COLLABORATION.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Collaboration.Interaction/composition/0"
+      }
+    ],
+    "owner": "Collaboration"
+  },
+  "TWINMOD.v4|EVT.COLLABORATION.RETURN|4.0.0-rc2.1": {
+    "kind": "event",
+    "locations": [
+      {
+        "field": "event_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.COLLABORATION.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Collaboration.Delegated/composition/0"
+      }
+    ],
+    "owner": "Collaboration"
+  },
+  "TWINMOD.v4|EVT.CORE.ADOPTION_OR_RESTRUCTURE|4.0.0-rc2.1": {
+    "kind": "event",
+    "locations": [
+      {
+        "field": "event_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.CORE.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Core.System/composition/0"
+      }
+    ],
+    "owner": "Core"
+  },
+  "TWINMOD.v4|EVT.FEEDBACK.REVIEW_DUE|4.0.0-rc2.1": {
+    "kind": "event",
+    "locations": [
+      {
+        "field": "event_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.FEEDBACK.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Feedback.Integrated-review/composition/0"
+      }
+    ],
+    "owner": "Feedback"
+  },
+  "TWINMOD.v4|EVT.OPERATION.ANOMALY|4.0.0-rc2.1": {
+    "kind": "event",
+    "locations": [
+      {
+        "field": "event_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.OPERATION.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Operation.Goal-led/composition/1"
+      },
+      {
+        "field": "event_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.OPERATION.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Operation.Outcome-led/composition/1"
+      },
+      {
+        "field": "event_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.OPERATION.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Operation.Project-led/composition/1"
+      },
+      {
+        "field": "event_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.OPERATION.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Operation.Standard/composition/1"
+      }
+    ],
+    "owner": "Operation"
+  },
+  "TWINMOD.v4|EVT.OPERATION.DELIVERY|4.0.0-rc2.1": {
+    "kind": "event",
+    "locations": [
+      {
+        "field": "event_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.OPERATION.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Operation.Goal-led/composition/0"
+      },
+      {
+        "field": "event_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.OPERATION.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Operation.Outcome-led/composition/0"
+      },
+      {
+        "field": "event_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.OPERATION.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Operation.Project-led/composition/0"
+      },
+      {
+        "field": "event_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.OPERATION.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Operation.Standard/composition/0"
+      }
+    ],
+    "owner": "Operation"
+  },
+  "TWINMOD.v4|EVT.PLANNING.CONFIGURED_REVIEW_DUE|4.0.0-rc2.1": {
+    "kind": "event",
+    "locations": [
+      {
+        "field": "event_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.PLANNING.RECONCILIATION_REVIEW|4.0.0-rc2.1",
+        "selector": "/Planning.Progressive/composition/1"
+      },
+      {
+        "field": "event_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.PLANNING.RECONCILIATION_REVIEW|4.0.0-rc2.1",
+        "selector": "/Planning.Version-led/composition/1"
+      }
+    ],
+    "owner": "Planning"
+  },
+  "TWINMOD.v4|EVT.PLANNING.NEW_NEED_OR_EVIDENCE|4.0.0-rc2.1": {
+    "kind": "event",
+    "locations": [
+      {
+        "field": "event_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.PLANNING.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Planning.Progressive/composition/0"
+      },
+      {
+        "field": "event_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.PLANNING.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Planning.Version-led/composition/0"
+      }
+    ],
+    "owner": "Planning"
+  },
+  "TWINMOD.v4|EVT.PRESENTATION.EXPECTATION_DUE|4.0.0-rc2.1": {
+    "kind": "event",
+    "locations": [
+      {
+        "field": "event_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.PRESENTATION.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Presentation.Forethought/composition/0"
+      }
+    ],
+    "owner": "Presentation"
+  },
+  "TWINMOD.v4|EVT.PROJECT.LIFECYCLE_CHANGE|4.0.0-rc2.1": {
+    "kind": "event",
+    "locations": [
+      {
+        "field": "event_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.PROJECT.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Project.Standard/composition/0"
+      }
+    ],
+    "owner": "Project"
+  },
+  "TWINMOD.v4|EVT.RECONCILIATION.SPECIFIED_NODE|4.0.0-rc2.1": {
+    "kind": "event",
+    "locations": [
+      {
+        "field": "event_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.RECONCILIATION.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Reconciliation.Maintenance/composition/0"
+      },
+      {
+        "field": "event_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.RECONCILIATION.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Reconciliation.Settlement/composition/0"
+      }
+    ],
+    "owner": "Reconciliation"
+  },
+  "TWINMOD.v4|EVT.RELIABILITY.RECOVERY_RESULT|4.0.0-rc2.1": {
+    "kind": "event",
+    "locations": [
+      {
+        "field": "event_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.RELIABILITY.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Reliability.Instrumented/composition/0"
+      },
+      {
+        "field": "event_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.RELIABILITY.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Reliability.Reactive/composition/0"
+      },
+      {
+        "field": "event_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.RELIABILITY.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Reliability.Recovery/composition/0"
+      }
+    ],
+    "owner": "Reliability"
+  },
+  "TWINMOD.v4|EVT.REPORTING.FORMAL_REPORT_AUTHORIZATION|4.0.0-rc2.1": {
+    "kind": "event",
+    "locations": [
+      {
+        "field": "event_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.REPORTING.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Reporting.Standard/composition/1"
+      }
+    ],
+    "owner": "Reporting"
+  },
+  "TWINMOD.v4|EVT.REPORTING.REPORT_WINDOW|4.0.0-rc2.1": {
+    "kind": "event",
+    "locations": [
+      {
+        "field": "event_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.REPORTING.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Reporting.Standard/composition/0"
+      }
+    ],
+    "owner": "Reporting"
+  },
+  "TWINMOD.v4|EVT.SCHEDULING.PERIOD_DUE|4.0.0-rc2.1": {
+    "kind": "event",
+    "locations": [
+      {
+        "field": "event_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.SCHEDULING.WORK_COMPOSITION|4.6.0",
+        "selector": "/Scheduling.Dual-track/composition/0"
+      }
+    ],
+    "owner": "Scheduling"
+  },
+  "TWINMOD.v4|FACT.EVIDENCE.ATTRIBUTED|4.0.0-rc2.1": {
+    "authority": "expression-local; no independent formal owner asserted",
+    "formal_ref": false,
+    "kind": "local expression fact",
+    "locations": [
+      {
+        "consumer_ref": "TWINMOD.v4|RULE.PROJECT.WRITE_EFFECT_ACCEPTANCE_SLICE|4.0.0-rc2.1",
+        "field": "variable.id=FACT.EVIDENCE.ATTRIBUTED",
+        "path": "definitions/TYPED.json",
+        "selector": "/TWINMOD.v4|RULE.PROJECT.WRITE_EFFECT_ACCEPTANCE_SLICE|4.0.0-rc2.1/definition/value/guard",
+        "source_consumers": [
+          "TWINMOD.research|RULE.PROJECT.WRITE_EFFECT_ACCEPTANCE_SLICE|c3c-r1"
+        ],
+        "source_length": 386,
+        "source_offset": 4044,
+        "source_path": "FOUNDATION.md",
+        "source_sha256": "7a8ee6a5b2e98c0c08f1fa07a73a66b6fa2bbae86085499d237437e4455e0e1e"
+      }
+    ],
+    "owner": "Project",
+    "type_ref": "TWINMOD.v4|TYPE.CORE.TRUTH|4.0.0-rc2.1"
+  },
+  "TWINMOD.v4|FACT.EVIDENCE.INVARIANT_MATCH|4.0.0-rc2.1": {
+    "authority": "expression-local; no independent formal owner asserted",
+    "formal_ref": false,
+    "kind": "local expression fact",
+    "locations": [
+      {
+        "consumer_ref": "TWINMOD.v4|RULE.PROJECT.WRITE_EFFECT_ACCEPTANCE_SLICE|4.0.0-rc2.1",
+        "field": "variable.id=FACT.EVIDENCE.INVARIANT_MATCH",
+        "path": "definitions/TYPED.json",
+        "selector": "/TWINMOD.v4|RULE.PROJECT.WRITE_EFFECT_ACCEPTANCE_SLICE|4.0.0-rc2.1/definition/value/guard",
+        "source_consumers": [
+          "TWINMOD.research|RULE.PROJECT.WRITE_EFFECT_ACCEPTANCE_SLICE|c3c-r1"
+        ],
+        "source_length": 396,
+        "source_offset": 4458,
+        "source_path": "FOUNDATION.md",
+        "source_sha256": "df207e0675899ea188ec8a62dba2d9e4a07a7e6180400255077816ed085deaa2"
+      }
+    ],
+    "owner": "Project",
+    "type_ref": "TWINMOD.v4|TYPE.CORE.TRUTH|4.0.0-rc2.1"
+  },
+  "TWINMOD.v4|FACT.EVIDENCE.TARGET_MATCH|4.0.0-rc2.1": {
+    "authority": "expression-local; no independent formal owner asserted",
+    "formal_ref": false,
+    "kind": "local expression fact",
+    "locations": [
+      {
+        "consumer_ref": "TWINMOD.v4|RULE.PROJECT.WRITE_EFFECT_ACCEPTANCE_SLICE|4.0.0-rc2.1",
+        "field": "variable.id=FACT.EVIDENCE.TARGET_MATCH",
+        "path": "definitions/TYPED.json",
+        "selector": "/TWINMOD.v4|RULE.PROJECT.WRITE_EFFECT_ACCEPTANCE_SLICE|4.0.0-rc2.1/definition/value/guard",
+        "source_consumers": [
+          "TWINMOD.research|RULE.PROJECT.WRITE_EFFECT_ACCEPTANCE_SLICE|c3c-r1"
+        ],
+        "source_length": 390,
+        "source_offset": 4882,
+        "source_path": "FOUNDATION.md",
+        "source_sha256": "44461e6b9d34848be5f20a0ff797dcc475cbc80f4712913c9435bd8e1e399022"
+      }
+    ],
+    "owner": "Project",
+    "type_ref": "TWINMOD.v4|TYPE.CORE.TRUTH|4.0.0-rc2.1"
+  },
+  "TWINMOD.v4|FACT.FLOW.ACCEPTANCE_FEASIBLE|4.0.0-rc2.1": {
+    "kind": "local declaration",
+    "locations": [
+      {
+        "path": "definitions/fragments/17dc54b6b6ade39ee6ca.txt",
+        "sha256": "17dc54b6b6ade39ee6ca08a53c0967bedc7b0ae704a61b79350a97d3cded60a9"
+      }
+    ],
+    "owner": "Foundation"
+  },
+  "TWINMOD.v4|FACT.FLOW.ALTERNATE_AUTHORITY_AVAILABLE|4.0.0-rc2.1": {
+    "kind": "local declaration",
+    "locations": [
+      {
+        "path": "definitions/fragments/b69e080d2df9b3ea88e2.txt",
+        "sha256": "b69e080d2df9b3ea88e290324deaad10c687a5dbcb12ede7f52d9b8958900e86"
+      }
+    ],
+    "owner": "Foundation"
+  },
+  "TWINMOD.v4|FACT.FLOW.ALTERNATE_REPAIR_AUTHORIZED|4.0.0-rc2.1": {
+    "kind": "local declaration",
+    "locations": [
+      {
+        "path": "definitions/fragments/386b118713570de88056.txt",
+        "sha256": "386b118713570de8805639d0dc01edf06c2c70f628dcc9c384d687776e9a35cc"
+      }
+    ],
+    "owner": "Foundation"
+  },
+  "TWINMOD.v4|FACT.FLOW.ANOMALY|4.0.0-rc2.1": {
+    "kind": "flow fact",
+    "locations": [
+      {
+        "path": "definitions/fragments/53c69dad6ca8e5f0511e.txt",
+        "sha256": "53c69dad6ca8e5f0511e8cfcf9047824c001831849e1377e5f2efbbf2ea15f46",
+        "source_sha256": "53c69dad6ca8e5f0511eb266ec94e0ac1543d15e825d877134034fea76a3827a"
+      },
+      {
+        "path": "definitions/fragments/53c69dad6ca8e5f0511e.txt",
+        "sha256": "53c69dad6ca8e5f0511e8cfcf9047824c001831849e1377e5f2efbbf2ea15f46"
+      }
+    ],
+    "owner": "Foundation"
+  },
+  "TWINMOD.v4|FACT.FLOW.COMMON_SAFE|4.0.0-rc2.1": {
+    "kind": "flow fact",
+    "locations": [
+      {
+        "path": "definitions/fragments/8f1eb8815b680636db8d.txt",
+        "sha256": "8f1eb8815b680636db8d0243e736843592e7395609d1d9acc0b02c6b340584d9",
+        "source_sha256": "8f1eb8815b680636db8d503510226e10651ded79657c0c16753f328bdbd86e77"
+      },
+      {
+        "path": "definitions/fragments/8f1eb8815b680636db8d.txt",
+        "sha256": "8f1eb8815b680636db8d0243e736843592e7395609d1d9acc0b02c6b340584d9"
+      }
+    ],
+    "owner": "Foundation"
+  },
+  "TWINMOD.v4|FACT.FLOW.CURRENT_CONDITIONS|4.0.0-rc2.1": {
+    "kind": "local declaration",
+    "locations": [
+      {
+        "path": "definitions/fragments/8a6c97478e0a7dac8f5b.txt",
+        "sha256": "8a6c97478e0a7dac8f5b095f97b4056cdcc37e25c86aef7b6cec183e8287be30"
+      }
+    ],
+    "owner": "Foundation"
+  },
+  "TWINMOD.v4|FACT.FLOW.DAILY_DUE|4.0.0-rc2.1": {
+    "kind": "flow fact",
+    "locations": [
+      {
+        "path": "definitions/fragments/604e47f168968c025920.txt",
+        "sha256": "604e47f168968c025920861ea9978e710b5bf6d698378656fb817dde932d0e3e",
+        "source_sha256": "604e47f168968c0259202c0d3aa69601f73d16e692199a67dbd93ce0de1b0ffc"
+      },
+      {
+        "path": "definitions/fragments/604e47f168968c025920.txt",
+        "sha256": "604e47f168968c025920861ea9978e710b5bf6d698378656fb817dde932d0e3e"
+      }
+    ],
+    "owner": "Foundation"
+  },
+  "TWINMOD.v4|FACT.FLOW.DAILY_ENABLED|4.0.0-rc2.1": {
+    "kind": "flow fact",
+    "locations": [
+      {
+        "path": "definitions/fragments/336d4a5402f6f3dc4359.txt",
+        "sha256": "336d4a5402f6f3dc4359b1a66a6a9986b30695f343a4a6a3f154fc2d116586f0",
+        "source_sha256": "336d4a5402f6f3dc43592a6d06ad5afd2bfa22219a6c842370cc0e08b1c2eb66"
+      },
+      {
+        "path": "definitions/fragments/336d4a5402f6f3dc4359.txt",
+        "sha256": "336d4a5402f6f3dc4359b1a66a6a9986b30695f343a4a6a3f154fc2d116586f0"
+      }
+    ],
+    "owner": "Foundation"
+  },
+  "TWINMOD.v4|FACT.FLOW.DIAGNOSE_FEASIBLE|4.0.0-rc2.1": {
+    "kind": "flow fact",
+    "locations": [
+      {
+        "path": "definitions/fragments/850f98134a0d2026e604.txt",
+        "sha256": "850f98134a0d2026e604f42b224d3742cf26a681990ed4b1647382aeaaed6d03",
+        "source_sha256": "850f98134a0d2026e6045ef36712377970d32da5c81606c8d6289ae85baffd17"
+      },
+      {
+        "path": "definitions/fragments/850f98134a0d2026e604.txt",
+        "sha256": "850f98134a0d2026e604f42b224d3742cf26a681990ed4b1647382aeaaed6d03"
+      }
+    ],
+    "owner": "Foundation"
+  },
+  "TWINMOD.v4|FACT.FLOW.EFFECT|4.0.0-rc2.1": {
+    "kind": "local declaration",
+    "locations": [
+      {
+        "path": "definitions/fragments/67aa8c7e8a3748fbddcf.txt",
+        "sha256": "67aa8c7e8a3748fbddcf28817b9cd50572ebab9361514df7f197ca8964d95cb2"
+      }
+    ],
+    "owner": "Foundation"
+  },
+  "TWINMOD.v4|FACT.FLOW.FEEDBACK_DUE|4.0.0-rc2.1": {
+    "kind": "flow fact",
+    "locations": [
+      {
+        "path": "definitions/fragments/d39fbf5cad8962693dcd.txt",
+        "sha256": "d39fbf5cad8962693dcdfb039c879288cd315d36966c81fd1f98131e931eee2b",
+        "source_sha256": "d39fbf5cad8962693dcd02039c27d00b238768f6ce98189a62e01f62e1c49eed"
+      },
+      {
+        "path": "definitions/fragments/d39fbf5cad8962693dcd.txt",
+        "sha256": "d39fbf5cad8962693dcdfb039c879288cd315d36966c81fd1f98131e931eee2b"
+      }
+    ],
+    "owner": "Foundation"
+  },
+  "TWINMOD.v4|FACT.FLOW.FEEDBACK_FEASIBLE|4.0.0-rc2.1": {
+    "kind": "flow fact",
+    "locations": [
+      {
+        "path": "definitions/fragments/227d5766373f7dcbf988.txt",
+        "sha256": "227d5766373f7dcbf988a5946c8241f5d1b87e239153f992384214c125bfa428",
+        "source_sha256": "227d5766373f7dcbf988cc138c1c1a334a636424008fd8b0a908ed1753b0b5b2"
+      },
+      {
+        "path": "definitions/fragments/227d5766373f7dcbf988.txt",
+        "sha256": "227d5766373f7dcbf988a5946c8241f5d1b87e239153f992384214c125bfa428"
+      }
+    ],
+    "owner": "Foundation"
+  },
+  "TWINMOD.v4|FACT.FLOW.FEEDBACK_INTEGRATED|4.0.0-rc2.1": {
+    "kind": "flow fact",
+    "locations": [
+      {
+        "path": "definitions/fragments/6920a321126bfd2df0eb.txt",
+        "sha256": "6920a321126bfd2df0eb2f543e445a0ff0d5824be4880386b0fb232a2efb2196",
+        "source_sha256": "6920a321126bfd2df0ebd0f5a0904c808f56f8fde8b2cf66ffd877b9ad74d110"
+      },
+      {
+        "path": "definitions/fragments/6920a321126bfd2df0eb.txt",
+        "sha256": "6920a321126bfd2df0eb2f543e445a0ff0d5824be4880386b0fb232a2efb2196"
+      }
+    ],
+    "owner": "Foundation"
+  },
+  "TWINMOD.v4|FACT.FLOW.INDEPENDENT_AUTHORIZED|4.0.0-rc2.1": {
+    "kind": "local declaration",
+    "locations": [
+      {
+        "path": "definitions/fragments/d29d5a64bf989271dca8.txt",
+        "sha256": "d29d5a64bf989271dca8e893e8958aeec5b54a9209a3d5dffb66fea30360ccec"
+      }
+    ],
+    "owner": "Foundation"
+  },
+  "TWINMOD.v4|FACT.FLOW.INDEPENDENT_DEPS_SATISFIED|4.0.0-rc2.1": {
+    "kind": "local declaration",
+    "locations": [
+      {
+        "path": "definitions/fragments/c5efe58b6f4777c195f3.txt",
+        "sha256": "c5efe58b6f4777c195f371d7ffe8879c651aa24bace20cd1055d0b191ed0f3b3"
+      }
+    ],
+    "owner": "Foundation"
+  },
+  "TWINMOD.v4|FACT.FLOW.INDEPENDENT_DISJOINT|4.0.0-rc2.1": {
+    "kind": "local declaration",
+    "locations": [
+      {
+        "path": "definitions/fragments/0174b376337e951d9478.txt",
+        "sha256": "0174b376337e951d9478ae009c9e424535e6204943a7242a8add820f6d7c76db"
+      }
+    ],
+    "owner": "Foundation"
+  },
+  "TWINMOD.v4|FACT.FLOW.INDEPENDENT_FEASIBLE|4.0.0-rc2.1": {
+    "kind": "local declaration",
+    "locations": [
+      {
+        "path": "definitions/fragments/79e3f8e64b7dd0c7d401.txt",
+        "sha256": "79e3f8e64b7dd0c7d4017b9f28070d380aaf431ec4e43d2a2e0b58e405a98715"
+      }
+    ],
+    "owner": "Foundation"
+  },
+  "TWINMOD.v4|FACT.FLOW.INDEPENDENT_IN_SCOPE|4.0.0-rc2.1": {
+    "kind": "local declaration",
+    "locations": [
+      {
+        "path": "definitions/fragments/e19e2e5cee0bdb7cfb6e.txt",
+        "sha256": "e19e2e5cee0bdb7cfb6e6d0d4ef13bb279962557777cf27686db5db850f2f217"
+      }
+    ],
+    "owner": "Foundation"
+  },
+  "TWINMOD.v4|FACT.FLOW.INVENTORY_FEASIBLE|4.0.0-rc2.1": {
+    "kind": "flow fact",
+    "locations": [
+      {
+        "path": "definitions/fragments/90f34fdc1d7bd32450fc.txt",
+        "sha256": "90f34fdc1d7bd32450fc1137812ead776cc9bc456d9b046fb1a26b0a7dfabd6c",
+        "source_sha256": "90f34fdc1d7bd32450fc6874deb2378c0e5d2ea6a81cc375cc467ce5e1323328"
+      },
+      {
+        "path": "definitions/fragments/90f34fdc1d7bd32450fc.txt",
+        "sha256": "90f34fdc1d7bd32450fc1137812ead776cc9bc456d9b046fb1a26b0a7dfabd6c"
+      }
+    ],
+    "owner": "Foundation"
+  },
+  "TWINMOD.v4|FACT.FLOW.PRIMARY_AUTHORITY_AVAILABLE|4.0.0-rc2.1": {
+    "kind": "local declaration",
+    "locations": [
+      {
+        "path": "definitions/fragments/d7739d4f32624e39c406.txt",
+        "sha256": "d7739d4f32624e39c4063f496d074978ec82b99b27a0b043ef82afbb87b05e9b"
+      }
+    ],
+    "owner": "Foundation"
+  },
+  "TWINMOD.v4|FACT.FLOW.READ_ALLOWED|4.0.0-rc2.1": {
+    "kind": "flow fact",
+    "locations": [
+      {
+        "path": "definitions/fragments/9656cd11bd0c2b6a513f.txt",
+        "sha256": "9656cd11bd0c2b6a513f63499bc15822780a119f5a96e49abda86183923e3ba3",
+        "source_sha256": "9656cd11bd0c2b6a513f55dff641b5d840513ee8a953534f812bbe3d0e8ceb9c"
+      },
+      {
+        "path": "definitions/fragments/9656cd11bd0c2b6a513f.txt",
+        "sha256": "9656cd11bd0c2b6a513f63499bc15822780a119f5a96e49abda86183923e3ba3"
+      }
+    ],
+    "owner": "Foundation"
+  },
+  "TWINMOD.v4|FACT.FLOW.RECOVERY_NEEDED|4.0.0-rc2.1": {
+    "kind": "local declaration",
+    "locations": [
+      {
+        "path": "definitions/fragments/8aadeba1e295f007e93c.txt",
+        "sha256": "8aadeba1e295f007e93cfadec83863d1bc9873b049e5c01c188f26fa9b1165fa"
+      }
+    ],
+    "owner": "Foundation"
+  },
+  "TWINMOD.v4|FACT.FLOW.RELIABILITY_ADOPTED|4.0.0-rc2.1": {
+    "kind": "flow fact",
+    "locations": [
+      {
+        "path": "definitions/fragments/ecb73a49fcdfc5f73133.txt",
+        "sha256": "ecb73a49fcdfc5f7313361e68f3f7603c96aa9c60736b46edfc9d12a1bf1d0bf",
+        "source_sha256": "ecb73a49fcdfc5f731332bdb3071217011f44a092acbac186ea02b0c8396f249"
+      },
+      {
+        "path": "definitions/fragments/ecb73a49fcdfc5f73133.txt",
+        "sha256": "ecb73a49fcdfc5f7313361e68f3f7603c96aa9c60736b46edfc9d12a1bf1d0bf"
+      }
+    ],
+    "owner": "Foundation"
+  },
+  "TWINMOD.v4|FACT.FLOW.RETRY_PROGRESS_BASIS|4.0.0-rc2.1": {
+    "kind": "local declaration",
+    "locations": [
+      {
+        "path": "definitions/fragments/3d19732d458f3efbcfd7.txt",
+        "sha256": "3d19732d458f3efbcfd70c85c3964f7fd9f2b43ad070634da9f4e8255a1ac6b8"
+      }
+    ],
+    "owner": "Foundation"
+  },
+  "TWINMOD.v4|FACT.FLOW.UNKNOWN_WRITE_INCIDENT|4.0.0-rc2.1": {
+    "kind": "local declaration",
+    "locations": [
+      {
+        "path": "definitions/fragments/012a25141fc48fc5f2ae.txt",
+        "sha256": "012a25141fc48fc5f2aee77581df56bf404e408b9b8c01efdacd047bbd2b076e"
+      }
+    ],
+    "owner": "Foundation"
+  },
+  "TWINMOD.v4|FACT.FLOW.WRITE_AUTHORIZED|4.0.0-rc2.1": {
+    "kind": "local declaration",
+    "locations": [
+      {
+        "path": "definitions/fragments/68012a790ce4de5c1566.txt",
+        "sha256": "68012a790ce4de5c15668ca99cb8c576d2b0120a5d37dfadf56e6af5b62f6ab2"
+      }
+    ],
+    "owner": "Foundation"
+  },
+  "TWINMOD.v4|INV.CORE.NO_CROSS_SCOPE_REUSE|4.0.0-rc2.1": {
+    "authority": "owner-local invariant; not a global Ref",
+    "formal_ref": false,
+    "kind": "local invariant",
+    "locations": [
+      {
+        "path": "spec/CORE/COMPOSITION.md",
+        "selector": "INV.CORE.NO_CROSS_SCOPE_REUSE"
+      }
+    ],
+    "owner": "Core"
+  },
+  "TWINMOD.v4|INV.CORE.NO_SILENT_VERSION_SWITCH|4.0.0-rc2.1": {
+    "authority": "owner-local invariant; not a global Ref",
+    "formal_ref": false,
+    "kind": "local invariant",
+    "locations": [
+      {
+        "path": "spec/CORE/COMPOSITION.md",
+        "selector": "INV.CORE.NO_SILENT_VERSION_SWITCH"
+      }
+    ],
+    "owner": "Core"
+  },
+  "TWINMOD.v4|INV.OPERATION.NO_BLIND_RETRY|4.0.0-rc2.1": {
+    "authority": "owner-local invariant; not a global Ref",
+    "formal_ref": false,
+    "kind": "local invariant",
+    "locations": [
+      {
+        "path": "spec/OPERATION/CONTRACT.md",
+        "selector": "INV.OPERATION.NO_BLIND_RETRY"
+      }
+    ],
+    "owner": "Operation",
+    "source_check": "GUARD_AND_DEPENDENCY",
+    "source_option": "OPT.FLOW.RETRY"
+  },
+  "TWINMOD.v4|INV.OPERATION.NO_INDEPENDENCE_WITH_COMMON_HAZARD|4.0.0-rc2.1": {
+    "authority": "owner-local invariant; not a global Ref",
+    "formal_ref": false,
+    "kind": "local invariant",
+    "locations": [
+      {
+        "path": "spec/OPERATION/CONTRACT.md",
+        "selector": "INV.OPERATION.NO_INDEPENDENCE_WITH_COMMON_HAZARD"
+      }
+    ],
+    "owner": "Operation",
+    "source_check": "GUARD_AND_DEPENDENCY",
+    "source_option": "OPT.FLOW.CONTINUE"
+  },
+  "TWINMOD.v4|INV.PROJECT.KEEP_INFLIGHT|4.0.0-rc2.1": {
+    "authority": "owner-local invariant; not a global Ref",
+    "formal_ref": false,
+    "kind": "local invariant",
+    "locations": [
+      {
+        "path": "spec/PROJECT/CONTRACT.md",
+        "selector": "INV.PROJECT.KEEP_INFLIGHT"
+      }
+    ],
+    "owner": "Project",
+    "source_check": "INFLIGHT_REMAINS_APPLICABLE"
+  },
+  "TWINMOD.v4|INV.PROJECT.NO_UNVERIFIED_COMPLETION|4.0.0-rc2.1": {
+    "authority": "owner-local invariant; not a global Ref",
+    "formal_ref": false,
+    "kind": "local invariant",
+    "locations": [
+      {
+        "path": "spec/PROJECT/CONTRACT.md",
+        "selector": "INV.PROJECT.NO_UNVERIFIED_COMPLETION"
+      }
+    ],
+    "owner": "Project",
+    "source_check": "ALL_APPLICABLE_SATISFIED"
+  },
+  "TWINMOD.v4|MOD.COLLABORATION|4.0.0-rc2.1": {
+    "kind": "module definition",
+    "locations": [
+      {
+        "path": "spec/COLLABORATION/DEFINITION.md"
+      }
+    ],
+    "owner": "Collaboration"
+  },
+  "TWINMOD.v4|MOD.CORE|4.0.0-rc2.1": {
+    "kind": "module definition",
+    "locations": [
+      {
+        "path": "spec/CORE/DEFINITION.md"
+      }
+    ],
+    "owner": "Core"
+  },
+  "TWINMOD.v4|MOD.FEEDBACK|4.0.0-rc2.1": {
+    "kind": "module definition",
+    "locations": [
+      {
+        "path": "spec/FEEDBACK/DEFINITION.md"
+      }
+    ],
+    "owner": "Feedback"
+  },
+  "TWINMOD.v4|MOD.OPERATION|4.0.0-rc2.1": {
+    "kind": "module definition",
+    "locations": [
+      {
+        "path": "spec/OPERATION/DEFINITION.md"
+      }
+    ],
+    "owner": "Operation"
+  },
+  "TWINMOD.v4|MOD.OUTCOME|4.0.0-rc2.1": {
+    "kind": "module definition",
+    "locations": [
+      {
+        "path": "spec/OUTCOME/DEFINITION.md"
+      }
+    ],
+    "owner": "Outcome"
+  },
+  "TWINMOD.v4|MOD.PLANNING|4.0.0-rc2.1": {
+    "kind": "module definition",
+    "locations": [
+      {
+        "path": "spec/PLANNING/DEFINITION.md"
+      }
+    ],
+    "owner": "Planning"
+  },
+  "TWINMOD.v4|MOD.PRESENTATION|4.0.0-rc2.1": {
+    "kind": "module definition",
+    "locations": [
+      {
+        "path": "spec/PRESENTATION/DEFINITION.md"
+      }
+    ],
+    "owner": "Presentation"
+  },
+  "TWINMOD.v4|MOD.PROJECT|4.0.0-rc2.1": {
+    "kind": "module definition",
+    "locations": [
+      {
+        "path": "spec/PROJECT/DEFINITION.md"
+      }
+    ],
+    "owner": "Project"
+  },
+  "TWINMOD.v4|MOD.RECONCILIATION|4.0.0-rc2.1": {
+    "kind": "module definition",
+    "locations": [
+      {
+        "path": "spec/RECONCILIATION/DEFINITION.md"
+      }
+    ],
+    "owner": "Reconciliation"
+  },
+  "TWINMOD.v4|MOD.RELIABILITY|4.0.0-rc2.1": {
+    "kind": "module definition",
+    "locations": [
+      {
+        "path": "spec/RELIABILITY/DEFINITION.md"
+      }
+    ],
+    "owner": "Reliability"
+  },
+  "TWINMOD.v4|MOD.REPORTING|4.0.0-rc2.1": {
+    "kind": "module definition",
+    "locations": [
+      {
+        "path": "spec/REPORTING/DEFINITION.md"
+      }
+    ],
+    "owner": "Reporting"
+  },
+  "TWINMOD.v4|MOD.SCHEDULING|4.0.0-rc2.1": {
+    "kind": "module definition",
+    "locations": [
+      {
+        "path": "spec/SCHEDULING/DEFINITION-4.6.0.md"
+      }
+    ],
+    "owner": "Scheduling"
+  },
+  "TWINMOD.v4|OBL.FLOW.DAILY|4.0.0-rc2.1": {
+    "kind": "flow obligation",
+    "locations": [
+      {
+        "path": "definitions/fragments/65aa952141768d2aadd2.txt",
+        "sha256": "65aa952141768d2aadd2e1c0cb25a7ad3752ef49eaad43cc3c9e3dfbb5228259",
+        "source_sha256": "65aa952141768d2aadd299a763b5d0e22cf330be18ce30cb799fbcfc90a3d571"
+      },
+      {
+        "path": "definitions/fragments/65aa952141768d2aadd2.txt",
+        "sha256": "65aa952141768d2aadd2e1c0cb25a7ad3752ef49eaad43cc3c9e3dfbb5228259"
+      },
+      {
+        "path": "definitions/fragments/eefb20290fe01c8ab313.txt",
+        "sha256": "eefb20290fe01c8ab313e4650bcb3515c3ab21db8807eed04fd5652b20c80201"
+      }
+    ],
+    "owner": "Reconciliation"
+  },
+  "TWINMOD.v4|OBL.FLOW.DIAGNOSIS|4.0.0-rc2.1": {
+    "kind": "flow obligation",
+    "locations": [
+      {
+        "path": "definitions/fragments/c43a3f21115dcacb9ec3.txt",
+        "sha256": "c43a3f21115dcacb9ec3fd46fed855fcc0ff268734838a617e92b351a8edeb5d",
+        "source_sha256": "c43a3f21115dcacb9ec3d0325506c1d0f483cbbb7f741b5e14ab36832942364b"
+      },
+      {
+        "path": "definitions/fragments/c43a3f21115dcacb9ec3.txt",
+        "sha256": "c43a3f21115dcacb9ec3fd46fed855fcc0ff268734838a617e92b351a8edeb5d"
+      },
+      {
+        "path": "definitions/fragments/2ab75fc88fa6fee42a33.txt",
+        "sha256": "2ab75fc88fa6fee42a334bfcfbfea3b17a20e904719839e0c4b7aa94011e6322"
+      }
+    ],
+    "owner": "Reliability"
+  },
+  "TWINMOD.v4|OBL.FLOW.FEEDBACK|4.0.0-rc2.1": {
+    "kind": "flow obligation",
+    "locations": [
+      {
+        "path": "definitions/fragments/3d57bd14f65284d5e2b3.txt",
+        "sha256": "3d57bd14f65284d5e2b33ab7ccd80e483894e660a2683f3fc9819dab901f2d16",
+        "source_sha256": "3d57bd14f65284d5e2b3761ec6d0d3f4e0937edb6681e67eddee271b31db66c5"
+      },
+      {
+        "path": "definitions/fragments/3d57bd14f65284d5e2b3.txt",
+        "sha256": "3d57bd14f65284d5e2b33ab7ccd80e483894e660a2683f3fc9819dab901f2d16"
+      },
+      {
+        "path": "definitions/fragments/3219093203847833465b.txt",
+        "sha256": "3219093203847833465b8760abdda2d1db30c7c77d2d9706bafbcf408db7cadf"
+      }
+    ],
+    "owner": "Feedback"
+  },
+  "TWINMOD.v4|OBL.FLOW.INDEPENDENT|4.0.0-rc2.1": {
+    "kind": "local declaration",
+    "locations": [
+      {
+        "path": "definitions/fragments/06e6f8161c660226235e.txt",
+        "sha256": "06e6f8161c660226235ef7ab3afbd36d7dafd78b09c5978ea618e4f4e1ab47c6"
+      }
+    ],
+    "owner": "Operation"
+  },
+  "TWINMOD.v4|OBL.FLOW.REPAIR|4.0.0-rc2.1": {
+    "kind": "local declaration",
+    "locations": [
+      {
+        "path": "definitions/fragments/f24c9acdf0f916e767ef.txt",
+        "sha256": "f24c9acdf0f916e767ef56f00fbc2d09b89edc14b319af3adfda29a13df7bd20"
+      }
+    ],
+    "owner": "Operation"
+  },
+  "TWINMOD.v4|OBL.FLOW.VERIFY_ACCEPTANCE|4.0.0-rc2.1": {
+    "kind": "local declaration",
+    "locations": [
+      {
+        "path": "definitions/fragments/7a073ef1b17f6b8d89f5.txt",
+        "sha256": "7a073ef1b17f6b8d89f5788125df7dbc633f184797de4c24c75e954a4d217371"
+      }
+    ],
+    "owner": "Operation"
+  },
+  "TWINMOD.v4|OBL.FLOW.VERIFY_EFFECT|4.0.0-rc2.1": {
+    "kind": "local declaration",
+    "locations": [
+      {
+        "path": "definitions/fragments/b0719c0ecba83a0e24bf.txt",
+        "sha256": "b0719c0ecba83a0e24bf182efc9633bf95e0d569e41a10d9b7625392390e423f"
+      }
+    ],
+    "owner": "Operation"
+  },
+  "TWINMOD.v4|OP.COLLABORATION.MANAGE_PLANNED_NECESSARY_WAIT|4.0.0-rc2.1": {
+    "kind": "operation",
+    "locations": [
+      {
+        "field": "operation_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.COLLABORATION.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Collaboration.Cooperative/composition/0"
+      },
+      {
+        "field": "operation_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.COLLABORATION.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Collaboration.Delegated/composition/1"
+      },
+      {
+        "field": "operation_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.COLLABORATION.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Collaboration.Interaction/composition/0"
+      }
+    ],
+    "owner": "Collaboration"
+  },
+  "TWINMOD.v4|OP.COLLABORATION.PUBLISH_ACCEPTANCE|4.0.0-rc2.1": {
+    "kind": "operation",
+    "locations": [
+      {
+        "field": "operation_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.COLLABORATION.HANDOFF_CONTINUITY|4.0.0-rc2.1",
+        "selector": "/Collaboration.Delegated/composition/2"
+      }
+    ],
+    "owner": "Collaboration"
+  },
+  "TWINMOD.v4|OP.COLLABORATION.RECEIVE_AND_VERIFY|4.0.0-rc2.1": {
+    "kind": "operation",
+    "locations": [
+      {
+        "field": "operation_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.COLLABORATION.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Collaboration.Delegated/composition/0"
+      }
+    ],
+    "owner": "Collaboration"
+  },
+  "TWINMOD.v4|OP.COLLABORATION.RECONCILE_HANDOFF|4.0.0-rc2.1": {
+    "kind": "operation",
+    "locations": [
+      {
+        "field": "operation_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.COLLABORATION.HANDOFF_CONTINUITY|4.0.0-rc2.1",
+        "selector": "/Collaboration.Delegated/composition/3"
+      }
+    ],
+    "owner": "Collaboration"
+  },
+  "TWINMOD.v4|OP.COLLABORATION.ROLE_AND_EXCHANGE_CONTRACT|4.0.0-rc2.1": {
+    "conditions": "只於實際採用 Mode、具名義務／適用事件、必要前置及合法授權成立；非新運行入口或普遍觸發。",
+    "kind": "operation contract",
+    "locations": [
+      {
+        "path": "spec/COLLABORATION/COLLABORATION.md"
+      },
+      {
+        "path": "spec/COLLABORATION/DEFINITION.md"
+      }
+    ],
+    "owner": "Collaboration",
+    "semantics": "在已採 Mode 及具體合作需要下，確認各方角色、合法交換範圍、責任與約定，記錄必要未決；不推定派工或跨案權威。"
+  },
+  "TWINMOD.v4|OP.CORE.ADOPTION_READBACK|4.0.0-rc2.1": {
+    "kind": "operation",
+    "locations": [
+      {
+        "field": "operation_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.CORE.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Core.System/composition/0"
+      }
+    ],
+    "owner": "Core"
+  },
+  "TWINMOD.v4|OP.CORE.MODE_MIGRATION|4.0.0-rc2.1": {
+    "conditions": "只於實際採用 Mode、具名義務／適用事件、必要前置及合法授權成立；非新運行入口或普遍觸發。",
+    "kind": "operation contract",
+    "locations": [
+      {
+        "path": "spec/CORE/ADOPTION.md"
+      },
+      {
+        "path": "spec/CORE/DEFINITION.md"
+      }
+    ],
+    "owner": "Core",
+    "semantics": "按合法新版升級／配置變更契約，對照原責任、Mode、相依及參數，轉換必要資料與引用；未完整不得生效。"
+  },
+  "TWINMOD.v4|OP.CORE.VALIDATE_ARCHITECTURE|4.0.0-rc2.1": {
+    "conditions": "只於實際採用 Mode、具名義務／適用事件、必要前置及合法授權成立；非新運行入口或普遍觸發。",
+    "kind": "operation contract",
+    "locations": [
+      {
+        "path": "spec/CORE/ARCHITECTURE.md"
+      },
+      {
+        "path": "spec/CORE/DEFINITION.md"
+      }
+    ],
+    "owner": "Core",
+    "semantics": "依共同組合契約核對合法採用、唯一權威、Mode、必要能力與相依；缺口不由 Off 或舊版供應。"
+  },
+  "TWINMOD.v4|OP.FEEDBACK.FEEDBACK_FOLLOWTHROUGH|4.0.0-rc2.1": {
+    "conditions": "只於實際採用 Mode、具名義務／適用事件、必要前置及合法授權成立；非新運行入口或普遍觸發。",
+    "kind": "operation contract",
+    "locations": [
+      {
+        "path": "spec/FEEDBACK/FEEDBACK.md"
+      },
+      {
+        "path": "spec/FEEDBACK/DEFINITION.md"
+      }
+    ],
+    "owner": "Feedback",
+    "semantics": "依原提議、合法裁決與實際落實證據追蹤，保存未決及必要下一步；不將提議或核可當已落實。"
+  },
+  "TWINMOD.v4|OP.FEEDBACK.FEEDBACK_INTEGRATED_REVIEW|4.0.0-rc2.1": {
+    "kind": "operation",
+    "locations": [
+      {
+        "field": "operation_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.FEEDBACK.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Feedback.Integrated-review/composition/0"
+      }
+    ],
+    "owner": "Feedback"
+  },
+  "TWINMOD.v4|OP.OPERATION.AUTHORITY_AND_CONDITIONS|4.0.0-rc2.1": {
+    "conditions": "只於實際採用 Mode、具名義務／適用事件、必要前置及合法授權成立；非新運行入口或普遍觸發。",
+    "kind": "operation contract",
+    "locations": [
+      {
+        "path": "spec/OPERATION/INTERACTION.md"
+      },
+      {
+        "path": "spec/OPERATION/DEFINITION.md"
+      }
+    ],
+    "owner": "Operation",
+    "semantics": "依現行工作定義確認合法權限、前置及實際可行性，分離已成立、未成立及未知；未授權不得操作。"
+  },
+  "TWINMOD.v4|OP.OPERATION.CONTAIN_AND_PRESERVE|4.0.0-rc2.1": {
+    "kind": "operation",
+    "locations": [
+      {
+        "field": "operation_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.OPERATION.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Operation.Goal-led/composition/1"
+      },
+      {
+        "field": "operation_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.OPERATION.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Operation.Outcome-led/composition/1"
+      },
+      {
+        "field": "operation_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.OPERATION.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Operation.Project-led/composition/1"
+      },
+      {
+        "field": "operation_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.OPERATION.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Operation.Standard/composition/1"
+      }
+    ],
+    "owner": "Operation"
+  },
+  "TWINMOD.v4|OP.OPERATION.EXECUTE_FEASIBLE_WORK|4.0.0-rc2.1": {
+    "conditions": "只於實際採用 Mode、具名義務／適用事件、必要前置及合法授權成立；非新運行入口或普遍觸發。",
+    "kind": "operation contract",
+    "locations": [
+      {
+        "path": "spec/OPERATION/INTERACTION.md"
+      },
+      {
+        "path": "spec/OPERATION/DEFINITION.md"
+      }
+    ],
+    "owner": "Operation",
+    "semantics": "在已核可工作及所採 Mode 範圍，執行具權限且條件成立的獨立可行工作，保存效果及未決；不越權或盲重播。"
+  },
+  "TWINMOD.v4|OP.OPERATION.EXECUTE_PROJECT_ASSESSMENT|4.0.0-rc2.1": {
+    "conditions": "只於實際採用 Mode、具名義務／適用事件、必要前置及合法授權成立；非新運行入口或普遍觸發。",
+    "kind": "operation contract",
+    "locations": [
+      {
+        "path": "spec/OPERATION/INTERACTION.md"
+      },
+      {
+        "path": "spec/OPERATION/DEFINITION.md"
+      }
+    ],
+    "owner": "Operation",
+    "semantics": "依合法工作評估需要取得並核對原件與實際效果，供 Project 判定；不以工具成功代替工作結案或自行改判準。"
+  },
+  "TWINMOD.v4|OP.OPERATION.RECONCILE_ACTUAL_OBLIGATION_COVERAGE|4.0.0-rc2.1": {
+    "conditions": "只於實際採用 Mode、具名義務／適用事件、必要前置及合法授權成立；非新運行入口或普遍觸發。",
+    "kind": "operation contract",
+    "locations": [
+      {
+        "path": "spec/OPERATION/INTERACTION.md"
+      },
+      {
+        "path": "spec/OPERATION/DEFINITION.md"
+      }
+    ],
+    "owner": "Operation",
+    "semantics": "依同一 scope、有效責任、原判準與實際證據核對義務覆蓋；未知或過期不認列，已成立不重作，保留未決。"
+  },
+  "TWINMOD.v4|OP.OPERATION.REFRESH_AFFECTED_OBLIGATIONS|4.0.0-rc2.1": {
+    "conditions": "只於實際採用 Mode、具名義務／適用事件、必要前置及合法授權成立；非新運行入口或普遍觸發。",
+    "kind": "operation contract",
+    "locations": [
+      {
+        "path": "spec/OPERATION/INTERACTION.md"
+      },
+      {
+        "path": "spec/OPERATION/DEFINITION.md"
+      }
+    ],
+    "owner": "Operation",
+    "semantics": "新事實或變更影響已成立義務時，只重核受影響的適用性、前置、覆蓋與可行工作；不修改其定義權威或默示取消責任。"
+  },
+  "TWINMOD.v4|OP.OPERATION.UNDERSTAND_AND_VERIFY|4.0.0-rc2.1": {
+    "conditions": "只於實際採用 Mode、具名義務／適用事件、必要前置及合法授權成立；非新運行入口或普遍觸發。",
+    "kind": "operation contract",
+    "locations": [
+      {
+        "path": "spec/OPERATION/INTERACTION.md"
+      },
+      {
+        "path": "spec/OPERATION/DEFINITION.md"
+      }
+    ],
+    "owner": "Operation",
+    "semantics": "針對原工作及交付具體理解、核對原證據、來源與實際效果，向適格 owner 提供具限制的結果；不以轉述替代原驗收。"
+  },
+  "TWINMOD.v4|OP.OPERATION.WRITE_READBACK|4.0.0-rc2.1": {
+    "kind": "operation",
+    "locations": [
+      {
+        "field": "operation_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.OPERATION.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Operation.Goal-led/composition/0"
+      },
+      {
+        "field": "operation_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.OPERATION.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Operation.Outcome-led/composition/0"
+      },
+      {
+        "field": "operation_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.OPERATION.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Operation.Project-led/composition/0"
+      },
+      {
+        "field": "operation_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.OPERATION.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Operation.Standard/composition/0"
+      }
+    ],
+    "owner": "Operation"
+  },
+  "TWINMOD.v4|OP.PLANNING.CHOOSE_FEASIBLE_WORK|4.0.0-rc2.1": {
+    "conditions": "只於實際採用 Mode、具名義務／適用事件、必要前置及合法授權成立；非新運行入口或普遍觸發。",
+    "kind": "operation contract",
+    "locations": [
+      {
+        "path": "spec/PLANNING/DESIGN.md"
+      },
+      {
+        "path": "spec/PLANNING/DEFINITION.md"
+      }
+    ],
+    "owner": "Planning",
+    "semantics": "按有效 Goal、Task／Flow、實際條件、專業方法及原優先權威提出或選擇合法可行工作；不得將候選當核可。"
+  },
+  "TWINMOD.v4|OP.PLANNING.DERIVE_AND_REVIEW_PLAN|4.0.0-rc2.1": {
+    "kind": "operation",
+    "locations": [
+      {
+        "field": "operation_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.PLANNING.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Planning.Progressive/composition/0"
+      },
+      {
+        "field": "operation_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.PLANNING.RECONCILIATION_REVIEW|4.0.0-rc2.1",
+        "selector": "/Planning.Progressive/composition/1"
+      },
+      {
+        "field": "operation_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.PLANNING.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Planning.Version-led/composition/0"
+      },
+      {
+        "field": "operation_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.PLANNING.RECONCILIATION_REVIEW|4.0.0-rc2.1",
+        "selector": "/Planning.Version-led/composition/1"
+      }
+    ],
+    "owner": "Planning"
+  },
+  "TWINMOD.v4|OP.PRESENTATION.DISTINGUISH_EXPECTED_ACTUAL_AND_UNRESOLVED|4.0.0-rc2.1": {
+    "conditions": "只於實際採用 Mode、具名義務／適用事件、必要前置及合法授權成立；非新運行入口或普遍觸發。",
+    "kind": "operation contract",
+    "locations": [
+      {
+        "path": "spec/PRESENTATION/PRESENTATION.md"
+      },
+      {
+        "path": "spec/PRESENTATION/DEFINITION.md"
+      }
+    ],
+    "owner": "Presentation",
+    "semantics": "呈現時分開預期、實際證據所支持結果與未決／限制；不得把預期或候選標為既成。"
+  },
+  "TWINMOD.v4|OP.PRESENTATION.FORETHOUGHT_BEFORE|4.0.0-rc2.1": {
+    "kind": "operation",
+    "locations": [
+      {
+        "field": "operation_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.PRESENTATION.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Presentation.Forethought/composition/0"
+      }
+    ],
+    "owner": "Presentation"
+  },
+  "TWINMOD.v4|OP.PRESENTATION.GROUND_PRESENTATION_IN_AUTHORITATIVE_RESULTS|4.0.0-rc2.1": {
+    "conditions": "只於實際採用 Mode、具名義務／適用事件、必要前置及合法授權成立；非新運行入口或普遍觸發。",
+    "kind": "operation contract",
+    "locations": [
+      {
+        "path": "spec/PRESENTATION/PRESENTATION.md"
+      },
+      {
+        "path": "spec/PRESENTATION/DEFINITION.md"
+      }
+    ],
+    "owner": "Presentation",
+    "semantics": "依受眾和目的使用原權威成果、範圍、判準、版本及限制形成呈現；不虛構成果、不取代正式驗收。"
+  },
+  "TWINMOD.v4|OP.PROJECT.DEFINITION_INTEGRITY|4.0.0-rc2.1": {
+    "conditions": "只於實際採用 Mode、具名義務／適用事件、必要前置及合法授權成立；非新運行入口或普遍觸發。",
+    "kind": "operation contract",
+    "locations": [
+      {
+        "path": "spec/PROJECT/INTEGRITY.md"
+      },
+      {
+        "path": "spec/PROJECT/DEFINITION.md"
+      }
+    ],
+    "owner": "Project",
+    "semantics": "核對當前正式 Goal、Task、Check、Flow 識別、依賴端點、合法變更及必要條件；只於 Outcome 已採才核對其專屬註冊。"
+  },
+  "TWINMOD.v4|OP.PROJECT.EVIDENCE_ASSESSMENT|4.0.0-rc2.1": {
+    "conditions": "只於實際採用 Mode、具名義務／適用事件、必要前置及合法授權成立；非新運行入口或普遍觸發。",
+    "kind": "operation contract",
+    "locations": [
+      {
+        "path": "spec/PROJECT/EVIDENCE.md"
+      },
+      {
+        "path": "spec/PROJECT/DEFINITION.md"
+      }
+    ],
+    "owner": "Project",
+    "semantics": "以現行具名或內嵌 Task 完成判準評估具資格證據，分離成立、失敗、缺證與有據不適用，保存正式判定。"
+  },
+  "TWINMOD.v4|OP.PROJECT.LIFECYCLE_RECORD|4.0.0-rc2.1": {
+    "kind": "operation",
+    "locations": [
+      {
+        "field": "operation_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.PROJECT.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Project.Standard/composition/0"
+      }
+    ],
+    "owner": "Project"
+  },
+  "TWINMOD.v4|OP.RECONCILIATION.DAILY_INVENTORY|4.0.0-rc2.1": {
+    "conditions": "只於實際採用 Mode、具名義務／適用事件、必要前置及合法授權成立；非新運行入口或普遍觸發。",
+    "kind": "operation contract",
+    "locations": [
+      {
+        "path": "spec/RECONCILIATION/RECONCILIATION.md"
+      },
+      {
+        "path": "spec/RECONCILIATION/DEFINITION.md"
+      }
+    ],
+    "owner": "Reconciliation",
+    "semantics": "僅在已採 Mode、daily 設定、適用日及實際可行條件成立時依原權威清點，必要差異回原 owner，不造新義務。"
+  },
+  "TWINMOD.v4|OP.RECONCILIATION.EVENT_RECONCILE|4.0.0-rc2.1": {
+    "kind": "operation",
+    "locations": [
+      {
+        "field": "operation_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.RECONCILIATION.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Reconciliation.Maintenance/composition/0"
+      },
+      {
+        "field": "operation_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.RECONCILIATION.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Reconciliation.Settlement/composition/0"
+      }
+    ],
+    "owner": "Reconciliation"
+  },
+  "TWINMOD.v4|OP.RECONCILIATION.PERIOD_MAINTENANCE|4.0.0-rc2.1": {
+    "conditions": "只於實際採用 Mode、具名義務／適用事件、必要前置及合法授權成立；非新運行入口或普遍觸發。",
+    "kind": "operation contract",
+    "locations": [
+      {
+        "path": "spec/RECONCILIATION/RECONCILIATION.md"
+      },
+      {
+        "path": "spec/RECONCILIATION/DEFINITION.md"
+      }
+    ],
+    "owner": "Reconciliation",
+    "semantics": "按已採維護／清算 Mode、合法週期與作用域、具名義務和實際資料核對期內差異與承接；不代替 Scheduling 或 Reporting 的正式決策。"
+  },
+  "TWINMOD.v4|OP.RELIABILITY.DIAGNOSE_RECOVER|4.0.0-rc2.1": {
+    "conditions": "只於實際採用 Mode、具名義務／適用事件、必要前置及合法授權成立；非新運行入口或普遍觸發。",
+    "kind": "operation contract",
+    "locations": [
+      {
+        "path": "spec/RELIABILITY/RELIABILITY.md"
+      },
+      {
+        "path": "spec/RELIABILITY/DEFINITION.md"
+      }
+    ],
+    "owner": "Reliability",
+    "semantics": "依已採 Mode 與真實異常診斷及提出或採用合法恢復方法；區分已知與未知，效果依 Operation 實際查核。"
+  },
+  "TWINMOD.v4|OP.RELIABILITY.KNOWLEDGE_REUSE|4.0.0-rc2.1": {
+    "conditions": "只於實際採用 Mode、具名義務／適用事件、必要前置及合法授權成立；非新運行入口或普遍觸發。",
+    "kind": "operation contract",
+    "locations": [
+      {
+        "path": "spec/RELIABILITY/RELIABILITY.md"
+      },
+      {
+        "path": "spec/RELIABILITY/DEFINITION.md"
+      }
+    ],
+    "owner": "Reliability",
+    "semantics": "按異常身分、情境、適用條件及既有可靠性知識選用已驗證方法；不將不同範圍或未證方法冒認有效。"
+  },
+  "TWINMOD.v4|OP.RELIABILITY.REVIEW_RECOVERY_EFFECT|4.0.0-rc2.1": {
+    "kind": "operation",
+    "locations": [
+      {
+        "field": "operation_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.RELIABILITY.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Reliability.Instrumented/composition/0"
+      },
+      {
+        "field": "operation_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.RELIABILITY.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Reliability.Reactive/composition/0"
+      },
+      {
+        "field": "operation_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.RELIABILITY.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Reliability.Recovery/composition/0"
+      }
+    ],
+    "owner": "Reliability"
+  },
+  "TWINMOD.v4|OP.REPORTING.PRODUCE_PERIODIC_REPORT|4.0.0-rc2.1": {
+    "kind": "operation",
+    "locations": [
+      {
+        "field": "operation_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.REPORTING.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Reporting.Standard/composition/0"
+      }
+    ],
+    "owner": "Reporting"
+  },
+  "TWINMOD.v4|OP.REPORTING.SETTLE_REPORT_BASELINE|4.0.0-rc2.1": {
+    "kind": "operation",
+    "locations": [
+      {
+        "field": "operation_ref",
+        "path": "definitions/MODE-CATALOG.json",
+        "rule_ref": "TWINMOD.v4|RULE.REPORTING.WORK_COMPOSITION|4.0.0-rc2.1",
+        "selector": "/Reporting.Standard/composition/1"
+      }
+    ],
+    "owner": "Reporting"
+  },
+  "TWINMOD.v4|OP.SCHEDULING.ADJUST_B|4.0.0-rc2.1": {
+    "conditions": "只於實際採用 Mode、具名義務／適用事件、必要前置及合法授權成立；非新運行入口或普遍觸發。",
+    "kind": "operation contract",
+    "locations": [
+      {
+        "path": "spec/SCHEDULING/SCHEDULE.md"
+      },
+      {
+        "path": "spec/SCHEDULING/DEFINITION-4.6.0.md"
+      }
+    ],
+    "owner": "Scheduling",
+    "semantics": "依既有 B 優先排程規則及有效證據調整實際工作與容量；保留 A 原基準及原權限、期間、清算。"
+  },
+  "TWINMOD.v4|OP.SCHEDULING.ESTABLISH_A_B|4.0.0-rc2.1": {
+    "conditions": "只於實際採用 Mode、具名義務／適用事件、必要前置及合法授權成立；非新運行入口或普遍觸發。",
+    "kind": "operation contract",
+    "locations": [
+      {
+        "path": "spec/SCHEDULING/SCHEDULE.md"
+      },
+      {
+        "path": "spec/SCHEDULING/DEFINITION-4.6.0.md"
+      }
+    ],
+    "owner": "Scheduling",
+    "semantics": "按有效期間、容量、工作及原合法優先權威形成 A 預設與 B 優先排程；兩者區分且不以工時或權重推成果。"
+  },
+  "TWINMOD.v4|OPT.FLOW.ACCEPT|4.0.0-rc2.1": {
+    "kind": "local option member",
+    "locations": [
+      {
+        "path": "definitions/fragments/7a073ef1b17f6b8d89f5.txt",
+        "selector": "/options/0"
+      }
+    ],
+    "owner": "original obligation owner",
+    "semantics": "具名局部選項，依所在 obligation 的 guard、target 及完成判準；非獨立授權或新增 Task。"
+  },
+  "TWINMOD.v4|OPT.FLOW.ALTERNATE_REPAIR|4.0.0-rc2.1": {
+    "kind": "local option member",
+    "locations": [
+      {
+        "path": "definitions/fragments/f24c9acdf0f916e767ef.txt",
+        "selector": "/options/1"
+      }
+    ],
+    "owner": "original obligation owner",
+    "semantics": "具名局部選項，依所在 obligation 的 guard、target 及完成判準；非獨立授權或新增 Task。"
+  },
+  "TWINMOD.v4|OPT.FLOW.CONTINUE|4.0.0-rc2.1": {
+    "kind": "local option member",
+    "locations": [
+      {
+        "path": "definitions/fragments/06e6f8161c660226235e.txt",
+        "selector": "/options/0"
+      }
+    ],
+    "owner": "original obligation owner",
+    "semantics": "具名局部選項，依所在 obligation 的 guard、target 及完成判準；非獨立授權或新增 Task。"
+  },
+  "TWINMOD.v4|OPT.FLOW.DIAGNOSE|4.0.0-rc2.1": {
+    "kind": "local option member",
+    "locations": [
+      {
+        "path": "definitions/fragments/2ab75fc88fa6fee42a33.txt",
+        "selector": "/options/0"
+      },
+      {
+        "path": "definitions/fragments/c43a3f21115dcacb9ec3.txt",
+        "selector": "/value/options/0"
+      }
+    ],
+    "owner": "original obligation owner",
+    "semantics": "具名局部選項，依所在 obligation 的 guard、target 及完成判準；非獨立授權或新增 Task。"
+  },
+  "TWINMOD.v4|OPT.FLOW.INVENTORY|4.0.0-rc2.1": {
+    "kind": "local option member",
+    "locations": [
+      {
+        "path": "definitions/fragments/65aa952141768d2aadd2.txt",
+        "selector": "/value/options/0"
+      },
+      {
+        "path": "definitions/fragments/eefb20290fe01c8ab313.txt",
+        "selector": "/options/0"
+      }
+    ],
+    "owner": "original obligation owner",
+    "semantics": "具名局部選項，依所在 obligation 的 guard、target 及完成判準；非獨立授權或新增 Task。"
+  },
+  "TWINMOD.v4|OPT.FLOW.RETRY|4.0.0-rc2.1": {
+    "kind": "local option member",
+    "locations": [
+      {
+        "path": "definitions/fragments/f24c9acdf0f916e767ef.txt",
+        "selector": "/options/0"
+      }
+    ],
+    "owner": "original obligation owner",
+    "semantics": "具名局部選項，依所在 obligation 的 guard、target 及完成判準；非獨立授權或新增 Task。"
+  },
+  "TWINMOD.v4|OPT.FLOW.REVIEW|4.0.0-rc2.1": {
+    "kind": "local option member",
+    "locations": [
+      {
+        "path": "definitions/fragments/3219093203847833465b.txt",
+        "selector": "/options/0"
+      },
+      {
+        "path": "definitions/fragments/3d57bd14f65284d5e2b3.txt",
+        "selector": "/value/options/0"
+      }
+    ],
+    "owner": "original obligation owner",
+    "semantics": "具名局部選項，依所在 obligation 的 guard、target 及完成判準；非獨立授權或新增 Task。"
+  },
+  "TWINMOD.v4|OPT.FLOW.VERIFY_ALTERNATE|4.0.0-rc2.1": {
+    "kind": "local option member",
+    "locations": [
+      {
+        "path": "definitions/fragments/b0719c0ecba83a0e24bf.txt",
+        "selector": "/options/1"
+      }
+    ],
+    "owner": "original obligation owner",
+    "semantics": "具名局部選項，依所在 obligation 的 guard、target 及完成判準；非獨立授權或新增 Task。"
+  },
+  "TWINMOD.v4|OPT.FLOW.VERIFY_PRIMARY|4.0.0-rc2.1": {
+    "kind": "local option member",
+    "locations": [
+      {
+        "path": "definitions/fragments/b0719c0ecba83a0e24bf.txt",
+        "selector": "/options/0"
+      }
+    ],
+    "owner": "original obligation owner",
+    "semantics": "具名局部選項，依所在 obligation 的 guard、target 及完成判準；非獨立授權或新增 Task。"
+  },
+  "TWINMOD.v4|RULE.OPERATION.RETRY_ELIGIBLE_SLICE|4.0.0-rc2.1": {
+    "kind": "typed declaration origin",
+    "locations": [
+      {
+        "container_ref": "TWINMOD.v4|RULE.OPERATION.TYPED_RETRY_ELIGIBLE_SLICE|4.0.0-rc2.1",
+        "path": "definitions/TYPED.json",
+        "selector": "/TWINMOD.v4|RULE.OPERATION.TYPED_RETRY_ELIGIBLE_SLICE|4.0.0-rc2.1/definition/value/origin"
+      }
+    ],
+    "owner": "Operation",
+    "semantics": "原規則的具名來源標記；只用於其當前 typed declaration 的語意追溯，非獨立可執行／可覆寫的規則。以 containing declaration 及其現行 owner 契約為準。"
+  },
+  "TWINMOD.v4|RULE.OPERATION.REVOKED_NO_RETRY|4.0.0-rc2.1": {
+    "kind": "typed declaration origin",
+    "locations": [
+      {
+        "container_ref": "TWINMOD.v4|RULE.OPERATION.TYPED_REVOKED_NO_RETRY_SLICE|4.0.0-rc2.1",
+        "path": "definitions/TYPED.json",
+        "selector": "/TWINMOD.v4|RULE.OPERATION.TYPED_REVOKED_NO_RETRY_SLICE|4.0.0-rc2.1/definition/value/origin"
+      }
+    ],
+    "owner": "Operation",
+    "semantics": "原規則的具名來源標記；只用於其當前 typed declaration 的語意追溯，非獨立可執行／可覆寫的規則。以 containing declaration 及其現行 owner 契約為準。"
+  },
+  "TWINMOD.v4|RULE.OPERATION.UNKNOWN_EFFECT_NO_RETRY|4.0.0-rc2.1": {
+    "kind": "typed declaration origin",
+    "locations": [
+      {
+        "container_ref": "TWINMOD.v4|RULE.OPERATION.TYPED_UNKNOWN_NO_RETRY_SLICE|4.0.0-rc2.1",
+        "path": "definitions/TYPED.json",
+        "selector": "/TWINMOD.v4|RULE.OPERATION.TYPED_UNKNOWN_NO_RETRY_SLICE|4.0.0-rc2.1/definition/value/origin"
+      }
+    ],
+    "owner": "Operation",
+    "semantics": "原規則的具名來源標記；只用於其當前 typed declaration 的語意追溯，非獨立可執行／可覆寫的規則。以 containing declaration 及其現行 owner 契約為準。"
+  },
+  "TWINMOD.v4|RULE.OPERATION.UNKNOWN_EFFECT_VERIFY|4.0.0-rc2.1": {
+    "kind": "typed declaration origin",
+    "locations": [
+      {
+        "container_ref": "TWINMOD.v4|RULE.OPERATION.TYPED_UNKNOWN_VERIFY_SLICE|4.0.0-rc2.1",
+        "path": "definitions/TYPED.json",
+        "selector": "/TWINMOD.v4|RULE.OPERATION.TYPED_UNKNOWN_VERIFY_SLICE|4.0.0-rc2.1/definition/value/origin"
+      }
+    ],
+    "owner": "Operation",
+    "semantics": "原規則的具名來源標記；只用於其當前 typed declaration 的語意追溯，非獨立可執行／可覆寫的規則。以 containing declaration 及其現行 owner 契約為準。"
+  },
+  "TWINMOD.v4|RULE.PROJECT.NORMAL_CLOSE_CHECKS_GATE|4.0.0-rc2.1": {
+    "kind": "typed declaration origin",
+    "locations": [
+      {
+        "container_ref": "TWINMOD.v4|RULE.PROJECT.TYPED_CHECK_RESOLVED_SLICE|4.0.0-rc2.1",
+        "path": "definitions/TYPED.json",
+        "selector": "/TWINMOD.v4|RULE.PROJECT.TYPED_CHECK_RESOLVED_SLICE|4.0.0-rc2.1/definition/value/origin"
+      }
+    ],
+    "owner": "Project",
+    "semantics": "原規則的具名來源標記；只用於其當前 typed declaration 的語意追溯，非獨立可執行／可覆寫的規則。以 containing declaration 及其現行 owner 契約為準。"
+  },
+  "TWINMOD.v4|RULE.PROJECT.NORMAL_CLOSE_FINISH_GATE|4.0.0-rc2.1": {
+    "kind": "typed declaration origin",
+    "locations": [
+      {
+        "container_ref": "TWINMOD.v4|RULE.PROJECT.TYPED_FINISH_DEPENDENCY_SLICE|4.0.0-rc2.1",
+        "path": "definitions/TYPED.json",
+        "selector": "/TWINMOD.v4|RULE.PROJECT.TYPED_FINISH_DEPENDENCY_SLICE|4.0.0-rc2.1/definition/value/origin"
+      }
+    ],
+    "owner": "Project",
+    "semantics": "原規則的具名來源標記；只用於其當前 typed declaration 的語意追溯，非獨立可執行／可覆寫的規則。以 containing declaration 及其現行 owner 契約為準。"
+  },
+  "TWINMOD.v4|WF.FLOW.DAILY_FEEDBACK_SLICE|4.0.0-rc2.1": {
+    "kind": "local declaration",
+    "locations": [
+      {
+        "path": "definitions/fragments/e5192feabc6dd185c711.txt",
+        "sha256": "e5192feabc6dd185c7118fcb1311ac226956c93f1675fb61302d02507ddc9234"
+      }
+    ],
+    "owner": "Reconciliation"
+  },
+  "TWINMOD.v4|WF.FLOW.FEEDBACK_REVIEW_SLICE|4.0.0-rc2.1": {
+    "kind": "local declaration",
+    "locations": [
+      {
+        "path": "definitions/fragments/36cf78774376b03aad92.txt",
+        "sha256": "36cf78774376b03aad9293c5e7ce799355049f1bfcdd4fc6ac747d475f5bd891"
+      }
+    ],
+    "owner": "Feedback"
+  },
+  "TWINMOD.v4|WF.FLOW.RECOVERY_CONTINUATION_SLICE|4.0.0-rc2.1": {
+    "kind": "local declaration",
+    "locations": [
+      {
+        "path": "definitions/fragments/1b886c21696c2044e91d.txt",
+        "sha256": "1b886c21696c2044e91d3f3cdcf7419284ad3dbcffe64c66736413b504c751ad"
+      }
+    ],
+    "owner": "Operation"
+  }
+}

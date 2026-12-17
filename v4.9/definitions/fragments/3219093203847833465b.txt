@@ -1,0 +1,311 @@
+{
+  "after": [],
+  "guard": {
+    "args": [
+      {
+        "args": [
+          {
+            "id": "FACT.FLOW.FEEDBACK_INTEGRATED",
+            "resultType": {
+              "definitionRef": {
+                "id": "TYPE.CORE.TRUTH",
+                "revision": "4.0.0-rc1",
+                "scope": "TWINMOD.v4"
+              },
+              "kind": "type",
+              "scopePolicy": "exact",
+              "tag": "ref"
+            },
+            "tag": "variable",
+            "version": "common-1.2-candidate"
+          },
+          {
+            "resultType": {
+              "definitionRef": {
+                "id": "TYPE.CORE.BOOL",
+                "revision": "4.0.0-rc1",
+                "scope": "TWINMOD.v4"
+              },
+              "kind": "type",
+              "scopePolicy": "exact",
+              "tag": "ref"
+            },
+            "tag": "literal",
+            "value": true,
+            "version": "common-1.2-candidate"
+          }
+        ],
+        "resultType": {
+          "definitionRef": {
+            "id": "TYPE.CORE.TRUTH",
+            "revision": "4.0.0-rc1",
+            "scope": "TWINMOD.v4"
+          },
+          "kind": "type",
+          "scopePolicy": "exact",
+          "tag": "ref"
+        },
+        "tag": "eq",
+        "version": "common-1.2-candidate"
+      },
+      {
+        "args": [
+          {
+            "id": "FACT.FLOW.FEEDBACK_DUE",
+            "resultType": {
+              "definitionRef": {
+                "id": "TYPE.CORE.TRUTH",
+                "revision": "4.0.0-rc1",
+                "scope": "TWINMOD.v4"
+              },
+              "kind": "type",
+              "scopePolicy": "exact",
+              "tag": "ref"
+            },
+            "tag": "variable",
+            "version": "common-1.2-candidate"
+          },
+          {
+            "resultType": {
+              "definitionRef": {
+                "id": "TYPE.CORE.BOOL",
+                "revision": "4.0.0-rc1",
+                "scope": "TWINMOD.v4"
+              },
+              "kind": "type",
+              "scopePolicy": "exact",
+              "tag": "ref"
+            },
+            "tag": "literal",
+            "value": true,
+            "version": "common-1.2-candidate"
+          }
+        ],
+        "resultType": {
+          "definitionRef": {
+            "id": "TYPE.CORE.TRUTH",
+            "revision": "4.0.0-rc1",
+            "scope": "TWINMOD.v4"
+          },
+          "kind": "type",
+          "scopePolicy": "exact",
+          "tag": "ref"
+        },
+        "tag": "eq",
+        "version": "common-1.2-candidate"
+      }
+    ],
+    "resultType": {
+      "definitionRef": {
+        "id": "TYPE.CORE.TRUTH",
+        "revision": "4.0.0-rc1",
+        "scope": "TWINMOD.v4"
+      },
+      "kind": "type",
+      "scopePolicy": "exact",
+      "tag": "ref"
+    },
+    "tag": "all",
+    "version": "common-1.2-candidate"
+  },
+  "join": "ANY_VERIFIED",
+  "options": [
+    {
+      "guard": {
+        "args": [
+          {
+            "args": [
+              {
+                "args": [
+                  {
+                    "id": "FACT.FLOW.COMMON_SAFE",
+                    "resultType": {
+                      "definitionRef": {
+                        "id": "TYPE.CORE.TRUTH",
+                        "revision": "4.0.0-rc1",
+                        "scope": "TWINMOD.v4"
+                      },
+                      "kind": "type",
+                      "scopePolicy": "exact",
+                      "tag": "ref"
+                    },
+                    "tag": "variable",
+                    "version": "common-1.2-candidate"
+                  },
+                  {
+                    "resultType": {
+                      "definitionRef": {
+                        "id": "TYPE.CORE.BOOL",
+                        "revision": "4.0.0-rc1",
+                        "scope": "TWINMOD.v4"
+                      },
+                      "kind": "type",
+                      "scopePolicy": "exact",
+                      "tag": "ref"
+                    },
+                    "tag": "literal",
+                    "value": true,
+                    "version": "common-1.2-candidate"
+                  }
+                ],
+                "resultType": {
+                  "definitionRef": {
+                    "id": "TYPE.CORE.TRUTH",
+                    "revision": "4.0.0-rc1",
+                    "scope": "TWINMOD.v4"
+                  },
+                  "kind": "type",
+                  "scopePolicy": "exact",
+                  "tag": "ref"
+                },
+                "tag": "eq",
+                "version": "common-1.2-candidate"
+              },
+              {
+                "args": [
+                  {
+                    "id": "FACT.FLOW.READ_ALLOWED",
+                    "resultType": {
+                      "definitionRef": {
+                        "id": "TYPE.CORE.TRUTH",
+                        "revision": "4.0.0-rc1",
+                        "scope": "TWINMOD.v4"
+                      },
+                      "kind": "type",
+                      "scopePolicy": "exact",
+                      "tag": "ref"
+                    },
+                    "tag": "variable",
+                    "version": "common-1.2-candidate"
+                  },
+                  {
+                    "resultType": {
+                      "definitionRef": {
+                        "id": "TYPE.CORE.BOOL",
+                        "revision": "4.0.0-rc1",
+                        "scope": "TWINMOD.v4"
+                      },
+                      "kind": "type",
+                      "scopePolicy": "exact",
+                      "tag": "ref"
+                    },
+                    "tag": "literal",
+                    "value": true,
+                    "version": "common-1.2-candidate"
+                  }
+                ],
+                "resultType": {
+                  "definitionRef": {
+                    "id": "TYPE.CORE.TRUTH",
+                    "revision": "4.0.0-rc1",
+                    "scope": "TWINMOD.v4"
+                  },
+                  "kind": "type",
+                  "scopePolicy": "exact",
+                  "tag": "ref"
+                },
+                "tag": "eq",
+                "version": "common-1.2-candidate"
+              }
+            ],
+            "resultType": {
+              "definitionRef": {
+                "id": "TYPE.CORE.TRUTH",
+                "revision": "4.0.0-rc1",
+                "scope": "TWINMOD.v4"
+              },
+              "kind": "type",
+              "scopePolicy": "exact",
+              "tag": "ref"
+            },
+            "tag": "all",
+            "version": "common-1.2-candidate"
+          },
+          {
+            "args": [
+              {
+                "id": "FACT.FLOW.FEEDBACK_FEASIBLE",
+                "resultType": {
+                  "definitionRef": {
+                    "id": "TYPE.CORE.TRUTH",
+                    "revision": "4.0.0-rc1",
+                    "scope": "TWINMOD.v4"
+                  },
+                  "kind": "type",
+                  "scopePolicy": "exact",
+                  "tag": "ref"
+                },
+                "tag": "variable",
+                "version": "common-1.2-candidate"
+              },
+              {
+                "resultType": {
+                  "definitionRef": {
+                    "id": "TYPE.CORE.BOOL",
+                    "revision": "4.0.0-rc1",
+                    "scope": "TWINMOD.v4"
+                  },
+                  "kind": "type",
+                  "scopePolicy": "exact",
+                  "tag": "ref"
+                },
+                "tag": "literal",
+                "value": true,
+                "version": "common-1.2-candidate"
+              }
+            ],
+            "resultType": {
+              "definitionRef": {
+                "id": "TYPE.CORE.TRUTH",
+                "revision": "4.0.0-rc1",
+                "scope": "TWINMOD.v4"
+              },
+              "kind": "type",
+              "scopePolicy": "exact",
+              "tag": "ref"
+            },
+            "tag": "eq",
+            "version": "common-1.2-candidate"
+          }
+        ],
+        "resultType": {
+          "definitionRef": {
+            "id": "TYPE.CORE.TRUTH",
+            "revision": "4.0.0-rc1",
+            "scope": "TWINMOD.v4"
+          },
+          "kind": "type",
+          "scopePolicy": "exact",
+          "tag": "ref"
+        },
+        "tag": "all",
+        "version": "common-1.2-candidate"
+      },
+      "ref": {
+        "id": "OPT.FLOW.REVIEW",
+        "revision": "4.0.0-rc1",
+        "scope": "TWINMOD.v4"
+      },
+      "target": {
+        "id": "OP.FEEDBACK.FEEDBACK_INTEGRATED_REVIEW",
+        "revision": "4.0.0-rc1",
+        "scope": "TWINMOD.v4"
+      }
+    }
+  ],
+  "owner": {
+    "id": "MOD.FEEDBACK",
+    "revision": "4.0.0-rc1",
+    "scope": "TWINMOD.v4"
+  },
+  "ref": {
+    "id": "OBL.FLOW.FEEDBACK",
+    "revision": "4.0.0-rc1",
+    "scope": "TWINMOD.v4"
+  },
+  "source": {
+    "anchor": "整合整理與交換閉環（Integrated-review 必須履行）",
+    "path": "FEEDBACK/FEEDBACK.md",
+    "sha256": "7b9e04fd5b0fe142acfcd79bdcb55bc2661f8b4bb90d00442e14b075ba0a68e6"
+  }
+}

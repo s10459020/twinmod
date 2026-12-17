@@ -1,0 +1,9 @@
+
+
+## TWINMOD.v4|RULE.OPERATION.WORK_COMPOSITION|4.0.0-rc1｜共同工作組合原位候選
+本段只聲明下列既有事件／操作在有據規劃或反應情境的可組合語意，不改其他操作，不將 event mapping 等同完整義務工作流。既有 Mode、參數、權威、授權及成果判準保持。
+- `TWINMOD.v4|EVT.OPERATION.DELIVERY|4.0.0-rc1` → `TWINMOD.v4|OP.OPERATION.WRITE_READBACK|4.0.0-rc1`；PLANNED／MUST；節點 WRITE_READBACK, DELIVERY_ACCEPTANCE；作用域 WORK_NODE, DELIVERY；實際交付含需要持久化的寫入，已授權且原位要求讀回；不強迫無寫入工作寫檔。
+- `TWINMOD.v4|EVT.OPERATION.ANOMALY|4.0.0-rc1` → `TWINMOD.v4|OP.OPERATION.CONTAIN_AND_PRESERVE|4.0.0-rc1`；REACTION／MUST；節點 INCIDENT；作用域 INCIDENT；實際異常；保全副作用與安全優先，沿既有恢復流程，不預排每次事故。
+
+正常 DERIVE_APPLICABLE_OBLIGATIONS、REFRESH_AFFECTED_OBLIGATIONS、工作起點、實質成果轉換、恢復及事故消費原規劃中的相關責任。預期≠實際事件；現行基準、實際成果到達、適用性、自然安全交接、合法授權、可行性、效果與覆蓋均須由原權威實際來源提供；未知保留。MUST 是既已成立的必要責任，不是授權；MAY 非必做，禁止／未知不得執行。事件操作集合無順序語意，真正先決依原 Task guard、WF/OBL.after 及業務契約；選擇與並行不越權。未知副作用先 VERIFY_EFFECT（沿原恢復入口），不盲重送；受影響工作受阻、其他合法獨立工作可繼續。已有效覆蓋不重做；覆蓋須同一責任實例、基準、範圍、節點及主責實際驗收引用，不能以 bool 或另一責任的 receipt 當完成。基準/模式/實例變更保留在途並依原權威重審，不讀 Off 正文、不當成取消；緊急必要安全/合法性處置依原契約。
+在原工作結果中簡述實際適用操作、必要差異、覆蓋與未決接續；無變更不生成例行管理報告。清點不額外形成中途插隊。Python Session.work_composition(work, observation=None) 只投影，ChatGPT 正常執行按本契約取真實來源、做合法操作、由 owner 驗收和必要讀回。沒有 host 不可宣稱可自動驗證現實。既有 live_flow、local、事件路由、日曆、恢復及 typed proof 保持；新非時間節點不套 period 流程。

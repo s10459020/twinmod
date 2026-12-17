@@ -1,0 +1,326 @@
+{
+  "coverage": "bounded candidate",
+  "key": "OBL.FLOW.DIAGNOSIS",
+  "owner": {
+    "id": "MOD.RELIABILITY",
+    "revision": "4.0.0-rc1",
+    "scope": "TWINMOD.v4"
+  },
+  "ref": {
+    "id": "OBL.FLOW.DIAGNOSIS",
+    "revision": "4.0.0-rc1",
+    "scope": "TWINMOD.v4"
+  },
+  "section": "obligations",
+  "value": {
+    "after": [],
+    "guard": {
+      "args": [
+        {
+          "args": [
+            {
+              "id": "FACT.FLOW.ANOMALY",
+              "resultType": {
+                "definitionRef": {
+                  "id": "TYPE.CORE.TRUTH",
+                  "revision": "4.0.0-rc1",
+                  "scope": "TWINMOD.v4"
+                },
+                "kind": "type",
+                "scopePolicy": "exact",
+                "tag": "ref"
+              },
+              "tag": "variable",
+              "version": "common-1.2-candidate"
+            },
+            {
+              "resultType": {
+                "definitionRef": {
+                  "id": "TYPE.CORE.BOOL",
+                  "revision": "4.0.0-rc1",
+                  "scope": "TWINMOD.v4"
+                },
+                "kind": "type",
+                "scopePolicy": "exact",
+                "tag": "ref"
+              },
+              "tag": "literal",
+              "value": true,
+              "version": "common-1.2-candidate"
+            }
+          ],
+          "resultType": {
+            "definitionRef": {
+              "id": "TYPE.CORE.TRUTH",
+              "revision": "4.0.0-rc1",
+              "scope": "TWINMOD.v4"
+            },
+            "kind": "type",
+            "scopePolicy": "exact",
+            "tag": "ref"
+          },
+          "tag": "eq",
+          "version": "common-1.2-candidate"
+        },
+        {
+          "args": [
+            {
+              "id": "FACT.FLOW.RELIABILITY_ADOPTED",
+              "resultType": {
+                "definitionRef": {
+                  "id": "TYPE.CORE.TRUTH",
+                  "revision": "4.0.0-rc1",
+                  "scope": "TWINMOD.v4"
+                },
+                "kind": "type",
+                "scopePolicy": "exact",
+                "tag": "ref"
+              },
+              "tag": "variable",
+              "version": "common-1.2-candidate"
+            },
+            {
+              "resultType": {
+                "definitionRef": {
+                  "id": "TYPE.CORE.BOOL",
+                  "revision": "4.0.0-rc1",
+                  "scope": "TWINMOD.v4"
+                },
+                "kind": "type",
+                "scopePolicy": "exact",
+                "tag": "ref"
+              },
+              "tag": "literal",
+              "value": true,
+              "version": "common-1.2-candidate"
+            }
+          ],
+          "resultType": {
+            "definitionRef": {
+              "id": "TYPE.CORE.TRUTH",
+              "revision": "4.0.0-rc1",
+              "scope": "TWINMOD.v4"
+            },
+            "kind": "type",
+            "scopePolicy": "exact",
+            "tag": "ref"
+          },
+          "tag": "eq",
+          "version": "common-1.2-candidate"
+        }
+      ],
+      "resultType": {
+        "definitionRef": {
+          "id": "TYPE.CORE.TRUTH",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "kind": "type",
+        "scopePolicy": "exact",
+        "tag": "ref"
+      },
+      "tag": "all",
+      "version": "common-1.2-candidate"
+    },
+    "join": "ANY_VERIFIED",
+    "options": [
+      {
+        "guard": {
+          "args": [
+            {
+              "args": [
+                {
+                  "args": [
+                    {
+                      "id": "FACT.FLOW.COMMON_SAFE",
+                      "resultType": {
+                        "definitionRef": {
+                          "id": "TYPE.CORE.TRUTH",
+                          "revision": "4.0.0-rc1",
+                          "scope": "TWINMOD.v4"
+                        },
+                        "kind": "type",
+                        "scopePolicy": "exact",
+                        "tag": "ref"
+                      },
+                      "tag": "variable",
+                      "version": "common-1.2-candidate"
+                    },
+                    {
+                      "resultType": {
+                        "definitionRef": {
+                          "id": "TYPE.CORE.BOOL",
+                          "revision": "4.0.0-rc1",
+                          "scope": "TWINMOD.v4"
+                        },
+                        "kind": "type",
+                        "scopePolicy": "exact",
+                        "tag": "ref"
+                      },
+                      "tag": "literal",
+                      "value": true,
+                      "version": "common-1.2-candidate"
+                    }
+                  ],
+                  "resultType": {
+                    "definitionRef": {
+                      "id": "TYPE.CORE.TRUTH",
+                      "revision": "4.0.0-rc1",
+                      "scope": "TWINMOD.v4"
+                    },
+                    "kind": "type",
+                    "scopePolicy": "exact",
+                    "tag": "ref"
+                  },
+                  "tag": "eq",
+                  "version": "common-1.2-candidate"
+                },
+                {
+                  "args": [
+                    {
+                      "id": "FACT.FLOW.READ_ALLOWED",
+                      "resultType": {
+                        "definitionRef": {
+                          "id": "TYPE.CORE.TRUTH",
+                          "revision": "4.0.0-rc1",
+                          "scope": "TWINMOD.v4"
+                        },
+                        "kind": "type",
+                        "scopePolicy": "exact",
+                        "tag": "ref"
+                      },
+                      "tag": "variable",
+                      "version": "common-1.2-candidate"
+                    },
+                    {
+                      "resultType": {
+                        "definitionRef": {
+                          "id": "TYPE.CORE.BOOL",
+                          "revision": "4.0.0-rc1",
+                          "scope": "TWINMOD.v4"
+                        },
+                        "kind": "type",
+                        "scopePolicy": "exact",
+                        "tag": "ref"
+                      },
+                      "tag": "literal",
+                      "value": true,
+                      "version": "common-1.2-candidate"
+                    }
+                  ],
+                  "resultType": {
+                    "definitionRef": {
+                      "id": "TYPE.CORE.TRUTH",
+                      "revision": "4.0.0-rc1",
+                      "scope": "TWINMOD.v4"
+                    },
+                    "kind": "type",
+                    "scopePolicy": "exact",
+                    "tag": "ref"
+                  },
+                  "tag": "eq",
+                  "version": "common-1.2-candidate"
+                }
+              ],
+              "resultType": {
+                "definitionRef": {
+                  "id": "TYPE.CORE.TRUTH",
+                  "revision": "4.0.0-rc1",
+                  "scope": "TWINMOD.v4"
+                },
+                "kind": "type",
+                "scopePolicy": "exact",
+                "tag": "ref"
+              },
+              "tag": "all",
+              "version": "common-1.2-candidate"
+            },
+            {
+              "args": [
+                {
+                  "id": "FACT.FLOW.DIAGNOSE_FEASIBLE",
+                  "resultType": {
+                    "definitionRef": {
+                      "id": "TYPE.CORE.TRUTH",
+                      "revision": "4.0.0-rc1",
+                      "scope": "TWINMOD.v4"
+                    },
+                    "kind": "type",
+                    "scopePolicy": "exact",
+                    "tag": "ref"
+                  },
+                  "tag": "variable",
+                  "version": "common-1.2-candidate"
+                },
+                {
+                  "resultType": {
+                    "definitionRef": {
+                      "id": "TYPE.CORE.BOOL",
+                      "revision": "4.0.0-rc1",
+                      "scope": "TWINMOD.v4"
+                    },
+                    "kind": "type",
+                    "scopePolicy": "exact",
+                    "tag": "ref"
+                  },
+                  "tag": "literal",
+                  "value": true,
+                  "version": "common-1.2-candidate"
+                }
+              ],
+              "resultType": {
+                "definitionRef": {
+                  "id": "TYPE.CORE.TRUTH",
+                  "revision": "4.0.0-rc1",
+                  "scope": "TWINMOD.v4"
+                },
+                "kind": "type",
+                "scopePolicy": "exact",
+                "tag": "ref"
+              },
+              "tag": "eq",
+              "version": "common-1.2-candidate"
+            }
+          ],
+          "resultType": {
+            "definitionRef": {
+              "id": "TYPE.CORE.TRUTH",
+              "revision": "4.0.0-rc1",
+              "scope": "TWINMOD.v4"
+            },
+            "kind": "type",
+            "scopePolicy": "exact",
+            "tag": "ref"
+          },
+          "tag": "all",
+          "version": "common-1.2-candidate"
+        },
+        "ref": {
+          "id": "OPT.FLOW.DIAGNOSE",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        },
+        "target": {
+          "id": "OP.RELIABILITY.DIAGNOSE_RECOVER",
+          "revision": "4.0.0-rc1",
+          "scope": "TWINMOD.v4"
+        }
+      }
+    ],
+    "owner": {
+      "id": "MOD.RELIABILITY",
+      "revision": "4.0.0-rc1",
+      "scope": "TWINMOD.v4"
+    },
+    "ref": {
+      "id": "OBL.FLOW.DIAGNOSIS",
+      "revision": "4.0.0-rc1",
+      "scope": "TWINMOD.v4"
+    },
+    "source": {
+      "anchor": "依 Operation INTERACTION 辨識異常、保全事實並合法恢復",
+      "path": "RELIABILITY/RELIABILITY.md",
+      "sha256": "2c10e9953443605b57521fe40ffcb29bba6e4a92f018c98372846c5bd57eb38d"
+    }
+  }
+}

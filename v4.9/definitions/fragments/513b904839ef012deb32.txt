@@ -1,0 +1,7 @@
+
+
+## TWINMOD.v4|RULE.PLANNING.WORK_COMPOSITION|4.0.0-rc1｜共同工作組合原位候選
+本段只聲明下列既有事件／操作在有據規劃或反應情境的可組合語意，不改其他操作，不將 event mapping 等同完整義務工作流。既有 Mode、參數、權威、授權及成果判準保持。
+- `TWINMOD.v4|EVT.PLANNING.NEW_NEED_OR_EVIDENCE|4.0.0-rc1` → `TWINMOD.v4|OP.PLANNING.DERIVE_AND_REVIEW_PLAN|4.0.0-rc1`；REACTION／MAY；節點 PLAN_REVIEW, STAGE_RESULT；作用域 WORK_NODE；實質影響才審視，原核可計畫保全；新想法不自動啟動／重排。MAY 只指候選審視方法，原必要審視義務仍依原規則。
+
+正常 DERIVE_AND_REVIEW_PLAN／合法工作修訂時，先從核可工作、Check、自然階段成果及已採配置推導相關 provider 的預期責任；無需使用者逐項指定清點或其他責任。由原政策來源解析適用範圍、實例及可接受節點；已配置且只有一個合法候選直接安排，多個合法候選由本次規劃按工作價值、安全交接、原計畫順序選擇（非事件列表字母順序），沒有合法候選或政策未知須保留具名未決。未決不自動阻塞獨立工作。只安排已授權責任，不增加持續義務／核可 Gate；必要預期、條件式反應、普通自主方法分離。原日曆義務按原權威，不以時間／對話次數當研究進展。普通改善不插隊，不改 R7。

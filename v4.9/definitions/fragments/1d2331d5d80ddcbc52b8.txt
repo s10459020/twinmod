@@ -1,0 +1,5 @@
+
+
+## C12 R11｜RULE.COLLABORATION.RESOURCE_HANDOFF（研究候選）
+`RULE.COLLABORATION.RESOURCE_HANDOFF@4.0.0-rc1`
+預期大量資料或高流量，且合法、技術可行、足以履約並有價值時，主動提出Codex協作；原件及運算留授權工程環境，回傳最小充分可核對的來源、固定版本、必要證據與結果。提案非派工，仍走既有DELIVERY契約及授權；不能降低證據要求或繞限額，無合適環境不虛構交付。

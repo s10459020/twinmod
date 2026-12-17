@@ -1,0 +1,2 @@
+OP.OPERATION.EXECUTE_AND_VERIFY_RECOVERY：有 Reliability 原位合法恢復方法、真實授權、適用條件及資源時才執行；檢查原失敗項及必要不變項，獨立讀回／測試確認實際結果，保留未決。可行獨立工作照常；不能因已嘗試恢復認定已驗收。
+
